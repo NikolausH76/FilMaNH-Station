@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.1/filmanh-station-0.2.1.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
   <a href="gehaeuse"><img src="https://img.shields.io/badge/Gehäuse-3MF_zum_Drucken-2A59D6?style=for-the-badge" alt="Gehäuse zum Drucken"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
@@ -194,8 +194,8 @@ weitergeben erlaubt – mit Namensnennung, nicht kommerziell, Änderungen unter 
 
 ## Image aufspielen und einrichten
 
-1. Unter [Releases](https://github.com/NikolausH76/FilMaNH-Station/releases/latest) die Datei
-   `filmanh-station-….img.xz` laden.
+1. Das Image laden: [`filmanh-station-0.2.1.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.1/filmanh-station-0.2.1.img.xz) (etwa 770 MB). Nicht jede Version bringt ein neues
+   Image mit – nach dem Einrichten holt sich die Station die neueste Version selbst.
 2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die microSD-Karte schreiben:
    **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
    ein).
@@ -203,9 +203,11 @@ weitergeben erlaubt – mit Namensnennung, nicht kommerziell, Änderungen unter 
 4. Die Station startet direkt in die Einrichtung: Sprache, Land und Zeitzone, WLAN (mit Kabel geht es ohne),
    dann **Mit Rechner** oder **Allein**.
 
-**Updates** sucht die Station selbst. Gibt es eine neue Version, steht oben „Update“; installiert wird auf
-Knopfdruck unter **Einstellungen**. Updates sind signiert, die Station prüft das vor dem Einspielen. Sicherheitsupdates
-des Systems spielt Raspberry Pi OS selbst ein.
+**Updates** sucht die Station selbst, jede Stunde; sofort geht es mit einem Tipp auf die Versionsnummer unten in den
+**Einstellungen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch der
+Werkstattmodus zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen**. Ein Update ist nur das
+Programm (etwa 10 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen.
+Sicherheitsupdates des Systems spielt Raspberry Pi OS selbst ein.
 
 ## Datenschutz
 

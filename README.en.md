@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.1/filmanh-station-0.2.1.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
   <a href="gehaeuse"><img src="https://img.shields.io/badge/Case-3MF_to_print-2A59D6?style=for-the-badge" alt="Case to print"></a>
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
@@ -193,16 +193,19 @@ it – with attribution, non-commercially, and changes under the same terms.
 
 ## Flash the image and set up
 
-1. Download `filmanh-station-….img.xz` from [Releases](https://github.com/NikolausH76/FilMaNH-Station/releases/latest).
+1. Download the image: [`filmanh-station-0.2.1.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.1/filmanh-station-0.2.1.img.xz) (about 770 MB). Not every version comes with a new
+   image – after setup, the station fetches the latest version itself.
 2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
    **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
 3. Put the card in the Pi, connect the display, scale and label printer, power on.
 4. The station starts straight into setup: language, country and time zone, Wi-Fi (not needed with a cable), then
    **With computer** or **Standalone**.
 
-The station looks for **updates** itself. If there's a new version, “Update” appears at the top; it is installed with
-a tap under **Settings**. Updates are signed, and the station checks this before installing. Raspberry Pi OS installs
-system security updates itself.
+The station looks for **updates** itself, every hour; tap the version number at the bottom of **Settings** to check right
+away. If there's a new version, the version number next to “FilMaNH Station” at the top turns red, and workshop mode
+shows the hint too; it is installed with a tap under **Settings**. An update is just the program (about 10 MB), not a
+new image. Updates are signed, and the station checks this before installing. Raspberry Pi OS installs system security
+updates itself.
 
 ## Privacy
 
