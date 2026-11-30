@@ -28,6 +28,7 @@
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
   <a href="gehaeuse"><img src="https://img.shields.io/badge/Gehäuse-3MF_zum_Drucken-2A59D6?style=for-the-badge" alt="Gehäuse zum Drucken"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
 
 ## Worum es geht
@@ -99,7 +100,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 - Laufender Druck mit Restzeit, Spulen in AMS und Slots, Hinweise des Druckers
 - **Live-Bild** der Druckerkamera; **Alle Drucker anzeigen** zeigt alle Kameras gleichzeitig als Kacheln
 - Allein: Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
-- Bambu Lab (A1, P1, P2S, X1, H2) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman)
+- Bambu Lab (A1, P1, P2S, X1, H2) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman,
+  Spulen per NFC-Aufkleber zuordnen)
 
 </td>
 <td width="50%" valign="top">
@@ -215,8 +217,13 @@ für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Sta
 
 - **Waage und Etikettendrucker am Pi** – am Rechner geprüft, an der Station noch nicht
 - **Raspberry Pi 5** und andere Displays als 7 Zoll mit 1024 × 600
-- **Alle Drucker anzeigen** mit Bambu-Druckern mit Video-Kamera (H2, X1, P2S) – geprüft mit dem Snapmaker U1
+- **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
+  anzeigen**
 - **Spoolman** am Snapmaker U1 (Extended Firmware)
+- **Update auf die nächste Version** – 0.2.0 ist die erste veröffentlichte; der Weg über GitHub läuft mit der
+  nächsten Version zum ersten Mal
+- **NFC-Aufkleber** am Snapmaker U1 (Extended Firmware): Spulen über den Aufkleber den Köpfen zuordnen – noch nicht
+  mit einem echten Aufkleber
 
 Wer etwas davon nutzt: Eine kurze [Rückmeldung](https://github.com/NikolausH76/FilMaNH-Station/issues) hilft.
 

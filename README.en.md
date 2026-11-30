@@ -28,6 +28,7 @@
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
   <a href="gehaeuse"><img src="https://img.shields.io/badge/Case-3MF_to_print-2A59D6?style=for-the-badge" alt="Case to print"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
 
 ## What it's about
@@ -100,7 +101,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 - Current print with time left, spools in the AMS and slots, printer messages
 - **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles
 - Standalone: chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
-- Bambu Lab (A1, P1, P2S, X1, H2) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman)
+- Bambu Lab (A1, P1, P2S, X1, H2) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman,
+  assigning spools via NFC tags)
 
 </td>
 <td width="50%" valign="top">
@@ -212,8 +214,13 @@ access codes are stored encrypted on the station.
 
 - **Scale and label printer on the Pi** – tested on the computer, not yet on the station
 - **Raspberry Pi 5** and displays other than 7 inch with 1024 × 600
-- **Show all printers** with Bambu printers that stream video (H2, X1, P2S) – tested with the Snapmaker U1
+- **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
+  printers**
 - **Spoolman** on the Snapmaker U1 (Extended firmware)
+- **Updating to the next version** – 0.2.0 is the first published one; the way via GitHub runs for the first time
+  with the next version
+- **NFC tags** on the Snapmaker U1 (Extended firmware): assigning spools to the toolheads via the tag – not yet with
+  a real tag
 
 If you use any of these, a short [report](https://github.com/NikolausH76/FilMaNH-Station/issues) helps.
 
