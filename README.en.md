@@ -22,7 +22,7 @@
 <p align="center"><a href="README.md">Deutsch</a> · <b>English</b></p>
 
 <p align="center">
-  <img src="images/start.png" width="800" alt="FilMaNH Station: home screen">
+  <img src="fotos/station-start.jpg" width="800" alt="FilMaNH Station in its printed case, home screen">
 </p>
 
 <p align="center">
@@ -167,6 +167,10 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 | **Case** (optional) | to print yourself, see below |
 
 ## Case to print
+
+<p align="center">
+  <img src="fotos/station-werkstatt.jpg" width="640" alt="Printed case with stand, workshop mode">
+</p>
 
 The [`gehaeuse`](gehaeuse) folder contains the parts as 3MF for printing and as STEP for editing:
 

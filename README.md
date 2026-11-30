@@ -22,7 +22,7 @@
 <p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
 
 <p align="center">
-  <img src="bilder/start.png" width="800" alt="FilMaNH Station: Startbildschirm">
+  <img src="fotos/station-start.jpg" width="800" alt="FilMaNH Station im gedruckten Gehäuse mit Startbildschirm">
 </p>
 
 <p align="center">
@@ -168,6 +168,10 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 | **Gehäuse** (optional) | zum Selberdrucken, siehe unten |
 
 ## Gehäuse zum Drucken
+
+<p align="center">
+  <img src="fotos/station-werkstatt.jpg" width="640" alt="Gedrucktes Gehäuse mit Standfuß, Werkstattmodus">
+</p>
 
 Im Ordner [`gehaeuse`](gehaeuse) liegen die Teile als 3MF zum Drucken und als STEP zum Anpassen:
 
