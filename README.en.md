@@ -220,8 +220,6 @@ access codes are stored encrypted on the station.
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
 - **Spoolman** on the Snapmaker U1 (Extended firmware)
-- **Updating to the next version** – 0.2.0 is the first published one; the way via GitHub runs for the first time
-  with the next version
 - **NFC tags** on the Snapmaker U1 (Extended firmware): assigning spools to the toolheads via the tag – not yet with
   a real tag
 

@@ -222,8 +222,6 @@ für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Sta
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
 - **Spoolman** am Snapmaker U1 (Extended Firmware)
-- **Update auf die nächste Version** – 0.2.0 ist die erste veröffentlichte; der Weg über GitHub läuft mit der
-  nächsten Version zum ersten Mal
 - **NFC-Aufkleber** am Snapmaker U1 (Extended Firmware): Spulen über den Aufkleber den Köpfen zuordnen – noch nicht
   mit einem echten Aufkleber
 
