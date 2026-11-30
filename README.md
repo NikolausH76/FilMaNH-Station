@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.5/filmanh-station-0.2.5.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.6/filmanh-station-0.2.6.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
   <a href="gehaeuse"><img src="https://img.shields.io/badge/Gehäuse-3MF_zum_Drucken-2A59D6?style=for-the-badge" alt="Gehäuse zum Drucken"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
@@ -110,8 +110,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 
 ### Verlauf und Drucke (allein)
 
-- Jeder Druck mit Vorschaubild, 3D-Ansicht, Filamenten, Kosten (Material, Strom, Maschine) und Meldungen des
-  Druckers
+- Jeder Druck mit Vorschaubild, 3D-Ansicht, Zeitraffer, Filamenten, Kosten (Material, Strom, Maschine) und Meldungen
+  des Druckers; der Verlauf lässt sich nach Drucker filtern
 - Offene Drucke entscheiden und buchen, Buchung zurücknehmen, als Ausschuss markieren, Notiz, Projekt
 - Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag
 
@@ -124,7 +124,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 
 ### Spulen und Etiketten
 
-- Rest, Lagerort, Öffnungs- und Trockendatum, Verlauf je Spule; alles bearbeiten
+- Rest, Lagerort, Öffnungs- und Trockendatum, Verlauf je Spule; alles bearbeiten, auch die Nummer (z.B. für ein
+  eigenes Lagersystem)
 - Etiketten auf dem Brother QL per USB, mit Nummer, Farbe und QR-Code
 - **Nachkaufen:** was unter Mindestbestand ist und was nach dem Verbrauch bald leer wird
 
@@ -136,6 +137,7 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 ### Werkstattmodus
 
 - Nach 3 Minuten ohne Berührung: Uhr und alle Drucke groß, lesbar aus ein paar Metern
+- Beim Wechsel und danach jede Minute einmal das Startvideo – gegen Einbrennen des Bildschirms
 - Der Fortschrittsbalken in der Farbe des Filaments, das gerade druckt
 - Ohne laufenden Druck wird das Display nach 15 Minuten dunkel
 
@@ -194,7 +196,7 @@ weitergeben erlaubt – mit Namensnennung, nicht kommerziell, Änderungen unter 
 
 ## Image aufspielen und einrichten
 
-1. Das Image laden: [`filmanh-station-0.2.5.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.5/filmanh-station-0.2.5.img.xz) (etwa 770 MB). Nicht jede Version bringt ein neues
+1. Das Image laden: [`filmanh-station-0.2.6.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.6/filmanh-station-0.2.6.img.xz) (etwa 860 MB). Nicht jede Version bringt ein neues
    Image mit – nach dem Einrichten holt sich die Station die neueste Version selbst.
 2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die microSD-Karte schreiben:
    **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
