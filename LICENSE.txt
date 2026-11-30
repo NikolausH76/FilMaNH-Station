@@ -1,0 +1,54 @@
+FilMaNH Station
+Copyright © 2026 N. Hass. Alle Rechte vorbehalten.
+
+Software: Das veröffentlichte Image und die Update-Pakete dürfen kostenlos genutzt
+werden. Der Quellcode ist nicht öffentlich; Weitergabe, Veränderung oder Verkauf des
+Quellcodes oder von Teilen davon sind ohne schriftliche Erlaubnis nicht gestattet.
+Der Verkauf der Software der FilMaNH Station (auch als Teil des Images) ist ohne
+schriftliche Erlaubnis nicht gestattet; die Rechte an den Bausteinen Dritter bleiben
+davon unberührt.
+
+Gehäuse: Die Dateien im Ordner „gehaeuse“ stehen unter der Lizenz Creative Commons
+Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 4.0
+International (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de
+Namensnennung: „FilMaNH Station – N. Hass“ mit Link auf
+https://github.com/NikolausH76/FilMaNH-Station
+
+Alles wird ohne Gewähr bereitgestellt. Für Schäden an Druckern, Geräten, Material
+oder Daten wird keine Haftung übernommen, soweit gesetzlich zulässig.
+
+Das Image enthält Raspberry Pi OS und weitere Bausteine Dritter unter ihren eigenen
+Lizenzen (Open Source). Deren Bedingungen gelten nur für diese Bausteine. Hinweise
+und Lizenztexte: FREMDE-BAUSTEINE.txt; im Image unter /usr/share/doc.
+
+Die FilMaNH Station ist ein unabhängiges Projekt und nicht mit Bambu Lab,
+Snapmaker, Raspberry Pi Ltd, Dymo oder Brother verbunden.
+
+--------------------------------------------------------------------------------
+English translation (the German version above prevails)
+
+FilMaNH Station
+Copyright © 2026 N. Hass. All rights reserved.
+
+Software: The published image and the update packages may be used free of charge.
+The source code is not public; distributing, modifying or selling the source code
+or parts of it is not permitted without written permission. Selling the FilMaNH
+Station software (also as part of the image) is not permitted without written
+permission; the rights to third-party components are not affected.
+
+Case: The files in the folder "gehaeuse" are licensed under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Attribution: "FilMaNH Station – N. Hass" with a link to
+https://github.com/NikolausH76/FilMaNH-Station
+
+Everything is provided without warranty. To the extent permitted by law, no
+liability is accepted for damage to printers, devices, material or data.
+
+The image contains Raspberry Pi OS and other third-party components under their
+own (open-source) licenses. Their terms apply only to those components. Notices
+and license texts: FREMDE-BAUSTEINE.txt; in the image under /usr/share/doc.
+
+FilMaNH Station is an independent project and not affiliated with Bambu Lab,
+Snapmaker, Raspberry Pi Ltd, Dymo or Brother.

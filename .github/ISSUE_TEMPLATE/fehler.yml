@@ -1,0 +1,48 @@
+name: Fehler melden / Report a bug
+description: Etwas an der Station funktioniert nicht wie erwartet. / Something on the station doesn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Deutsch oder Englisch, beides ist willkommen – andere Sprachen gehen auch. / German or English, both are welcome – other languages are fine too.
+  - type: input
+    id: version
+    attributes:
+      label: Station-Version / Station version
+      description: Einstellungen, unten / Settings, at the bottom
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Betriebsart / Mode
+      options:
+        - Mit Rechner / With computer
+        - Allein / Standalone
+        - Allein als Hauptgerät / Standalone as main device
+    validations:
+      required: true
+  - type: input
+    id: filmanh
+    attributes:
+      label: FilMaNH-Version am Rechner / FilMaNH version on the computer
+      description: Nur wenn ein Rechner gekoppelt ist. / Only if a computer is paired.
+      placeholder: "1.4.4, macOS"
+  - type: input
+    id: hardware
+    attributes:
+      label: Raspberry Pi, Display, Waage, Etikettendrucker / Raspberry Pi, display, scale, label printer
+      placeholder: "z.B. / e.g. Pi 4 2 GB, 7\" 1024 × 600, Dymo M5, Brother QL-800"
+  - type: input
+    id: printer
+    attributes:
+      label: Drucker und Firmware / Printer and firmware
+      placeholder: "z.B. / e.g. A1 mini 01.08.01.00 mit AMS lite / with AMS lite, Snapmaker U1 2.1.2"
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen? Ein Foto vom Display hilft. / What did you do, what did you expect, what happened instead? A photo of the display helps.
+    validations:
+      required: true

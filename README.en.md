@@ -1,0 +1,227 @@
+<p align="center">
+  <img src="bilder/logo.png" width="104" alt="FilMaNH logo">
+</p>
+
+<h1 align="center">FilMaNH Station</h1>
+
+<p align="center">
+  <b>Weigh spools, add new ones and print labels – right next to the 3D printer</b><br>
+  A Raspberry Pi with a 7-inch touch display, a scale and a label printer.<br>
+  On its own with its own printers, or together with <a href="https://github.com/NikolausH76/FilMaNH">FilMaNH</a> on a Mac or Windows PC.
+</p>
+
+<p align="center">
+  🌐 <b>Deutsch · English · Español · Français · Italiano · Nederlands · Polski</b><br>
+  <sub>Interface in 7 languages</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/github/v/release/NikolausH76/FilMaNH-Station?label=Version&color=2A59D6" alt="Latest version"></a>
+</p>
+
+<p align="center"><a href="README.md">Deutsch</a> · <b>English</b></p>
+
+<p align="center">
+  <img src="images/start.png" width="800" alt="FilMaNH Station: home screen">
+</p>
+
+<p align="center">
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/latest"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
+  <a href="gehaeuse"><img src="https://img.shields.io/badge/Case-3MF_to_print-2A59D6?style=for-the-badge" alt="Case to print"></a>
+</p>
+
+## What it's about
+
+The spool sits next to the printer, the computer is somewhere else. The station brings the essentials to where you
+print: put the spool on the scale, tap, done – the remaining amount is right again. Add new spools from the catalog,
+and the label comes straight out of the printer next to it. And when nobody touches it, the display shows in large
+type what the printers are doing.
+
+The station is an add-on to FilMaNH. It runs on a Raspberry Pi from a ready-made image – no keyboard, no command-line
+setup.
+
+## Two modes
+
+| | **With computer** | **Standalone** |
+|---|---|---|
+| Who reads the printers | FilMaNH on the computer | the station |
+| Where spools and prints live | on the computer | on the station |
+| What the station does | weigh, add spools, labels, view printers | everything: printers, deductions, history, projects, costs |
+| Computer must be running | yes | no |
+
+**With computer**, the station pairs with FilMaNH (version 1.2.9 or later): in FilMaNH under **Settings › Station**
+turn on “Allow station”, tap the computer on the station, check that both show the same 6-digit code, then click
+**Allow** on the computer. No phone is needed.
+
+**Standalone**, the station connects to the printers itself and keeps the inventory. That suits you if the computer
+isn't always on.
+
+**Station as main device (FilMaNH 1.4.0 or later):** If you already use FilMaNH, you can transfer all data to the
+station – spools, prints, projects, photos and access codes. The station then works on its own, and FilMaNH on the
+computer shows its state: spools, printers with live status, history, statistics. Changes are then made on the
+station only. **Bring back** makes the computer the main device again at any time. The computer keeps forwarding
+print files from Bambu Studio to the station so it knows the usage per spool.
+
+## Features
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="images/wiegen.png" alt="Weigh">
+
+### Weigh
+
+- Put the spool on the scale: the station suggests the spools whose weight matches; otherwise enter the number or
+  scan the label
+- Remaining = scale minus empty-spool weight, booked with one tap
+- The scale wakes the station: spool on, display on
+
+</td>
+<td width="50%" valign="top">
+
+<img src="images/neu.png" alt="New spool">
+
+### New spool
+
+- Brand, material and colour from the catalog with over 7,000 filaments, or your own filament
+- New and sealed or opened – then the weight on the scale counts
+- Several identical spools at once, with price and storage location, straight with a label
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="images/drucker.png" alt="Printers">
+
+### Printers
+
+- Current print with time left, spools in the AMS and slots, printer messages
+- **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles
+- Standalone: chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
+- Bambu Lab (A1, P1, P2S, X1, H2) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="images/druck.png" alt="Print">
+
+### History and prints (standalone)
+
+- Every print with preview, 3D view, filaments, costs (material, power, machine) and printer messages
+- Decide and book open prints, undo a deduction, mark as waste, note, project
+- Projects with a selling price from costs, labour and markup
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="images/spule.png" alt="Spool">
+
+### Spools and labels
+
+- Remaining amount, location, opened and dried date, history per spool; edit everything
+- Labels on a Brother QL via USB, with number, colour and QR code
+- **Reorder:** what's below minimum stock and what will run out soon at the current usage
+
+</td>
+<td width="50%" valign="top">
+
+<img src="images/werkstatt.png" alt="Workshop mode">
+
+### Workshop mode
+
+- After 3 minutes without a touch: clock and all prints in large type, readable from a few metres
+- The progress bar in the colour of the filament that's printing right now
+- With no print running, the display goes dark after 15 minutes
+
+</td>
+</tr>
+</table>
+
+## How it works together
+
+- **FilMaNH on Mac and Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH) is the program on the computer.
+  With a computer, the station uses its inventory; as main device, the computer shows the station's state. If one of
+  the devices can no longer find the other at its address (new address from the router, Wi-Fi instead of cable), it
+  searches for it on its own.
+- **Phone (Android and iPhone):** The FilMaNH apps pair with the main device – the computer or, when the station
+  works on its own, the station (QR code under **Settings**). Scan spools, put them in slots, weigh, view printers.
+- **Printers:** The station only reads the printers. On the printer it only switches the chamber light, and on the
+  Snapmaker U1 also the camera while the live view is open. It deletes files on the printer's storage only after you
+  confirm, and never during a print. LAN mode or developer mode is not needed.
+
+## What you need
+
+| Part | Note |
+|---|---|
+| **Raspberry Pi 4** | 2 GB or more, tested with it. A Raspberry Pi 5 should work (not tested). |
+| **microSD card** | 16 GB or more |
+| **7-inch HDMI touch display, 1024 × 600** | Touch via USB. The image is set to 1024 × 600. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. |
+| **Power supply** | official USB-C power supply for the Pi 4 (5.1 V, 3 A). If the display needs more power than the Pi provides over USB: a USB hub with its own power supply. |
+| **Scale** (optional) | Dymo M5 via USB (other Dymo USB scales should work). It switches itself off after 3 minutes; the station then shows “Scale off”. |
+| **Label printer** (optional) | Brother QL via USB, e.g. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
+| **Barcode scanner** (optional) | any USB scanner that types like a keyboard: FilMaNH labels and EAN codes |
+| **Case** (optional) | to print yourself, see below |
+
+## Case to print
+
+The [`gehaeuse`](gehaeuse) folder contains the parts as 3MF for printing and as STEP for editing:
+
+| File | What |
+|---|---|
+| `Gehaeuse-vorne.3mf` | front frame with display window and logo |
+| `Rueckdeckel.3mf` | back cover |
+| `Pi-Halter.3mf` | holder for the Pi 4 on the outside of the back |
+| `Klemme-4x.3mf` | four clamps that hold the display |
+| `Standfuss.3mf` | stand; the station leans back 31° in it |
+| `FilMaNH-Station-Druckteile.3mf` | all parts together, with colours for the logo (Bambu Studio) |
+| `FilMaNH-Station-Gehaeuse.step` | the whole case for editing in CAD |
+
+Everything is held with M3 screws.
+
+The case is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): print, modify and share
+it – with attribution, non-commercially, and changes under the same terms.
+
+## Flash the image and set up
+
+1. Download `filmanh-station-….img.xz` from [Releases](https://github.com/NikolausH76/FilMaNH-Station/releases/latest).
+2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
+   **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
+3. Put the card in the Pi, connect the display, scale and label printer, power on.
+4. The station starts straight into setup: language, country and time zone, Wi-Fi (not needed with a cable), then
+   **With computer** or **Standalone**.
+
+The station looks for **updates** itself. If there's a new version, “Update” appears at the top; it is installed with
+a tap under **Settings**. Updates are signed, and the station checks this before installing. Raspberry Pi OS installs
+system security updates itself.
+
+## Privacy
+
+Your data stays with you: on the station or on your computer – no account, no cloud, no analytics. The station only
+goes online for its updates (here on GitHub), for Raspberry Pi OS security updates and for the time. The printers'
+access codes are stored encrypted on the station.
+
+## Built in, but not tested yet
+
+- **Scale and label printer on the Pi** – tested on the computer, not yet on the station
+- **Raspberry Pi 5** and displays other than 7 inch with 1024 × 600
+- **Show all printers** with Bambu printers that stream video (H2, X1, P2S) – tested with the Snapmaker U1
+- **Spoolman** on the Snapmaker U1 (Extended firmware)
+
+If you use any of these, a short [report](https://github.com/NikolausH76/FilMaNH-Station/issues) helps.
+
+## Questions and bugs
+
+Please report them as an [issue](https://github.com/NikolausH76/FilMaNH-Station/issues).
+
+---
+
+© 2026 N. Hass. Free to use, all rights reserved; the source code is not public. Case: CC BY-NC-SA 4.0. ([License](LICENSE.txt))
+
+The image contains Raspberry Pi OS and free software under their own licenses: [third-party components](FREMDE-BAUSTEINE.txt).
+
+FilMaNH Station is an independent project and not affiliated with Bambu Lab, Snapmaker, Raspberry Pi Ltd, Dymo or
+Brother.

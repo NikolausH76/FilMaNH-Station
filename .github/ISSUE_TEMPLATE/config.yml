@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: FilMaNH Station (Deutsch)
+    url: https://github.com/NikolausH76/FilMaNH-Station#readme
+    about: Einrichtung, Teile, Gehäuse und Zusammenspiel mit FilMaNH.
+  - name: FilMaNH Station (English)
+    url: https://github.com/NikolausH76/FilMaNH-Station/blob/main/README.en.md
+    about: Setup, parts, case and how it works with FilMaNH.
+  - name: FilMaNH (Mac, Windows, Handy / phone)
+    url: https://github.com/NikolausH76/FilMaNH/issues
+    about: Fehler im Programm auf dem Rechner oder in den Handy-Apps bitte dort melden. / Please report bugs in the computer program or the phone apps there.
