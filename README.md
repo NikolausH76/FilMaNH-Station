@@ -219,7 +219,6 @@ für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Sta
 
 ## Eingebaut, aber noch nicht getestet
 
-- **Waage und Etikettendrucker am Pi** – am Rechner geprüft, an der Station noch nicht
 - **Raspberry Pi 5** und andere Displays als 7 Zoll mit 1024 × 600
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**

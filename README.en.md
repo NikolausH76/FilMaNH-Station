@@ -218,7 +218,6 @@ access codes are stored encrypted on the station.
 
 ## Built in, but not tested yet
 
-- **Scale and label printer on the Pi** – tested on the computer, not yet on the station
 - **Raspberry Pi 5** and displays other than 7 inch with 1024 × 600
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
