@@ -47,7 +47,7 @@ setup.
 |---|---|---|
 | Who reads the printers | FilMaNH on the computer | the station |
 | Where spools and prints live | on the computer | on the station |
-| What the station does | weigh, add spools, labels, view printers | everything: printers, deductions, history, projects, costs |
+| What the station does | weigh, add spools, labels, view printers | everything: printers, deductions, history, projects, costs, statistics |
 | Computer must be running | yes | no |
 
 **With computer**, the station pairs with FilMaNH (version 1.2.9 or later): in FilMaNH under **Settings › Station**
@@ -115,6 +115,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
   history can be filtered by printer
 - Decide and book open prints, undo a deduction, mark as waste, note, project
 - Projects with a selling price from costs, labour and markup
+- Statistics: prints, filament, costs, waste and purge waste, costs per month, per material, per printer and the most
+  expensive models – for 30 days, the year or everything
 
 </td>
 </tr>

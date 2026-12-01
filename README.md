@@ -47,7 +47,7 @@ Einrichtung per Kommandozeile.
 |---|---|---|
 | Wer liest die Drucker aus | FilMaNH auf dem Rechner | die Station |
 | Wo liegen Spulen und Drucke | auf dem Rechner | auf der Station |
-| Was die Station tut | wiegen, Spulen anlegen, Etiketten, Drucker ansehen | alles: Drucker, Buchen, Verlauf, Projekte, Kosten |
+| Was die Station tut | wiegen, Spulen anlegen, Etiketten, Drucker ansehen | alles: Drucker, Buchen, Verlauf, Projekte, Kosten, Auswertung |
 | Rechner muss laufen | ja | nein |
 
 **Mit Rechner** koppelt sich die Station mit FilMaNH (ab Version 1.2.9): In FilMaNH unter **Einstellungen ›
@@ -114,6 +114,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
   des Druckers; der Verlauf lässt sich nach Drucker filtern
 - Offene Drucke entscheiden und buchen, Buchung zurücknehmen, als Ausschuss markieren, Notiz, Projekt
 - Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag
+- Auswertung: Drucke, Filament, Kosten, Ausschuss und Spülabfall, Kosten je Monat, je Material, je Drucker und die
+  teuersten Modelle – für 30 Tage, das Jahr oder alles
 
 </td>
 </tr>
