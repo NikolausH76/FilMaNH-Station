@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.6/filmanh-station-0.2.6.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
-  <a href="gehaeuse"><img src="https://img.shields.io/badge/Case-3MF_to_print-2A59D6?style=for-the-badge" alt="Case to print"></a>
+  <a href="#case-to-print"><img src="https://img.shields.io/badge/Case-soon_on_MakerWorld-2A59D6?style=for-the-badge" alt="Case: soon on MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
 
@@ -179,22 +179,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
   <img src="fotos/station-werkstatt.jpg" width="640" alt="Printed case with stand, workshop mode">
 </p>
 
-The [`gehaeuse`](gehaeuse) folder contains the parts as 3MF for printing and as STEP for editing:
-
-| File | What |
-|---|---|
-| `Gehaeuse-vorne.3mf` | front frame with display window and logo |
-| `Rueckdeckel.3mf` | back cover |
-| `Pi-Halter.3mf` | holder for the Pi 4 on the outside of the back |
-| `Klemme-4x.3mf` | four clamps that hold the display |
-| `Standfuss.3mf` | stand; the station leans back 31° in it |
-| `FilMaNH-Station-Druckteile.3mf` | all parts together, with colours for the logo (Bambu Studio) |
-| `FilMaNH-Station-Gehaeuse.step` | the whole case for editing in CAD |
-
-Everything is held with M3 screws.
-
-The case is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): print, modify and share
-it – with attribution, non-commercially, and changes under the same terms.
+> [!NOTE]
+> The print files for the case are being revised. The link to MakerWorld will follow shortly.
 
 ## Flash the image and set up
 

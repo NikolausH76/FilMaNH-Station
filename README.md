@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.6/filmanh-station-0.2.6.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
-  <a href="gehaeuse"><img src="https://img.shields.io/badge/Gehäuse-3MF_zum_Drucken-2A59D6?style=for-the-badge" alt="Gehäuse zum Drucken"></a>
+  <a href="#gehäuse-zum-drucken"><img src="https://img.shields.io/badge/Gehäuse-bald_auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse: bald auf MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
 
@@ -179,22 +179,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
   <img src="fotos/station-werkstatt.jpg" width="640" alt="Gedrucktes Gehäuse mit Standfuß, Werkstattmodus">
 </p>
 
-Im Ordner [`gehaeuse`](gehaeuse) liegen die Teile als 3MF zum Drucken und als STEP zum Anpassen:
-
-| Datei | Was |
-|---|---|
-| `Gehaeuse-vorne.3mf` | Rahmen mit Display-Fenster und Logo |
-| `Rueckdeckel.3mf` | Rückdeckel |
-| `Pi-Halter.3mf` | Halter für den Pi 4 außen auf der Rückseite |
-| `Klemme-4x.3mf` | vier Klemmen, die das Display halten |
-| `Standfuss.3mf` | Standfuß, die Station steht darin um 31° zurückgeneigt |
-| `FilMaNH-Station-Druckteile.3mf` | alle Teile zusammen, mit Farben für das Logo (Bambu Studio) |
-| `FilMaNH-Station-Gehaeuse.step` | das ganze Gehäuse zum Ändern im CAD |
-
-Verschraubt wird alles mit M3-Schrauben.
-
-Das Gehäuse steht unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de): drucken, ändern und
-weitergeben erlaubt – mit Namensnennung, nicht kommerziell, Änderungen unter denselben Bedingungen.
+> [!NOTE]
+> Die Druckdateien für das Gehäuse werden gerade überarbeitet. Der Link zu MakerWorld folgt in Kürze.
 
 ## Image aufspielen und einrichten
 
