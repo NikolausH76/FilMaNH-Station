@@ -180,7 +180,7 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 </p>
 
 > [!NOTE]
-> Die Druckdateien für das [Gehäuse: ](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause)
+> Die Druckdateien für das [Gehäuse](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause) hier. 
 
 ## Image aufspielen und einrichten
 
