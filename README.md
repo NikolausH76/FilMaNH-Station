@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.2.6/filmanh-station-0.2.6.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
-  <a href="#gehäuse-zum-drucken"><img src="https://img.shields.io/badge/Gehäuse-bald_auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse: bald auf MakerWorld"></a>
+  <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/Gehäuse-bald_auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse: auf MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
 
