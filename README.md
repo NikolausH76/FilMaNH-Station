@@ -31,6 +31,10 @@
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/filmanh"><img src="https://img.shields.io/badge/FilMaNH_unterstützen-Ko--fi-FF5E5B?style=for-the-badge" alt="FilMaNH auf Ko-fi unterstützen"></a>
+</p>
+
 ## Worum es geht
 
 Die Spule liegt neben dem Drucker, der Rechner steht woanders. Die Station bringt das Wichtigste dorthin, wo

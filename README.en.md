@@ -31,6 +31,10 @@
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/filmanh"><img src="https://img.shields.io/badge/Support_FilMaNH-Ko--fi-FF5E5B?style=for-the-badge" alt="Support FilMaNH on Ko-fi"></a>
+</p>
+
 ## What it's about
 
 The spool sits next to the printer, the computer is somewhere else. The station brings the essentials to where you
