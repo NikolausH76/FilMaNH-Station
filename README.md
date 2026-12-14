@@ -47,19 +47,19 @@ Einrichtung per Kommandozeile.
 
 ## Zwei Betriebsarten
 
-| | **Mit Rechner** | **Allein** |
+| | **Hauptgerät: Rechner** | **Hauptgerät: Diese Station** |
 |---|---|---|
 | Wer liest die Drucker aus | FilMaNH auf dem Rechner | die Station |
 | Wo liegen Spulen und Drucke | auf dem Rechner | auf der Station |
-| Was die Station kann | alles wie allein (ab FilMaNH 1.9.0) | alles: Drucker, Buchen, Verlauf, Projekte, Verkauf, Kosten, Auswertung |
+| Was die Station kann | alles (ab FilMaNH 1.9.0) | alles: Drucker, Buchen, Verlauf, Projekte, Verkauf, Kosten, Auswertung |
 | Rechner muss laufen | ja | nein |
 
-**Mit Rechner** koppelt sich die Station mit FilMaNH (ab Version 1.2.9): In FilMaNH unter **Einstellungen ›
-Station** „Station erlauben“ einschalten, an der Station den Rechner antippen, an beiden Geräten den gleichen
-6-stelligen Code prüfen, am Rechner **Erlauben**. Ein Handy braucht man dafür nicht.
+**Rechner als Hauptgerät:** Die Station koppelt sich mit FilMaNH (ab Version 1.2.9): In FilMaNH unter
+**Einstellungen › Station** „Station erlauben“ einschalten, an der Station den Rechner antippen, an beiden Geräten den
+gleichen 6-stelligen Code prüfen, am Rechner **Erlauben**. Ein Handy braucht man dafür nicht.
 
-**Allein** verbindet sich die Station selbst mit den Druckern und führt den Bestand. Das passt, wenn der Rechner
-nicht immer läuft.
+**Diese Station als Hauptgerät:** Die Station verbindet sich selbst mit den Druckern und führt den Bestand. Das passt,
+wenn der Rechner nicht immer läuft.
 
 **Station als Hauptgerät (ab FilMaNH 1.4.0):** Wer schon mit FilMaNH arbeitet, kann alle Daten auf die Station
 übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf
@@ -158,12 +158,12 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 ## Zusammenspiel
 
 - **FilMaNH auf Mac und Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH) ist das Programm auf dem Rechner.
-  Mit Rechner nutzt die Station dessen Bestand; als Hauptgerät zeigt der Rechner den Stand der Station an. Findet
-  eines der Geräte das andere nicht mehr unter seiner Adresse (neue Adresse vom Router, WLAN statt Kabel), sucht es
-  von selbst danach.
+  Ist der Rechner das Hauptgerät, nutzt die Station dessen Bestand; ist die Station das Hauptgerät, zeigt der Rechner
+  ihren Stand an. Findet eines der Geräte das andere nicht mehr unter seiner Adresse (neue Adresse vom Router, WLAN
+  statt Kabel), sucht es von selbst danach.
 - **Handy (Android und iPhone):** Die FilMaNH-Apps koppeln sich mit dem Hauptgerät – mit dem Rechner oder, wenn die
-  Station allein arbeitet, mit der Station (QR-Code unter **Einstellungen**). Spulen scannen, in Slots legen,
-  wiegen, Drucker ansehen.
+  Station allein arbeitet, mit der Station (QR-Code unter **Einstellungen › Rechner und Handys**). Spulen scannen, in
+  Slots legen, wiegen, Drucker ansehen.
 - **Drucker:** Die Station liest die Drucker nur aus. Am Drucker schaltet sie nur das Innenlicht, beim Snapmaker U1
   dazu die Kamera, solange das Live-Bild offen ist. Dateien auf dem Druckerspeicher löscht sie nur nach Bestätigung
   und nie während eines Drucks. LAN-Modus oder Entwicklermodus braucht es nicht.
@@ -198,13 +198,13 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
    **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
    ein).
 3. Karte in den Pi, Display, Waage und Etikettendrucker anschließen, Strom an.
-4. Die Station startet direkt in die Einrichtung: Sprache, Land und Zeitzone, WLAN (mit Kabel geht es ohne),
-   dann **Mit Rechner** oder **Allein**.
+4. Die Station startet direkt in die Einrichtung: Sprache, Land und Zeitzone, WLAN (mit Kabel geht es ohne), dann das
+   **Hauptgerät**: **Diese Station** oder **Rechner**.
 
-**Updates** sucht die Station selbst, jede Stunde; sofort geht es mit einem Tipp auf die Versionsnummer unten in den
-**Einstellungen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch der
-Werkstattmodus zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen**. Ein Update ist nur das
-Programm (etwa 10 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen.
+**Updates** sucht die Station selbst, jede Stunde; sofort geht es unter **Einstellungen › System** mit
+**Nach Updates suchen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch der
+Werkstattmodus zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen › System**. Ein Update ist nur
+das Programm (etwa 10 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen.
 Sicherheitsupdates des Systems spielt Raspberry Pi OS selbst ein.
 
 ## Datenschutz

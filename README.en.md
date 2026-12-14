@@ -47,19 +47,19 @@ setup.
 
 ## Two modes
 
-| | **With computer** | **Standalone** |
+| | **Main device: Computer** | **Main device: This station** |
 |---|---|---|
 | Who reads the printers | FilMaNH on the computer | the station |
 | Where spools and prints live | on the computer | on the station |
-| What the station can do | everything it can do standalone (from FilMaNH 1.9.0) | everything: printers, deductions, history, projects, sales, costs, statistics |
+| What the station can do | everything (from FilMaNH 1.9.0) | everything: printers, deductions, history, projects, sales, costs, statistics |
 | Computer must be running | yes | no |
 
-**With computer**, the station pairs with FilMaNH (version 1.2.9 or later): in FilMaNH under **Settings › Station**
-turn on “Allow station”, tap the computer on the station, check that both show the same 6-digit code, then click
-**Allow** on the computer. No phone is needed.
+**Computer as main device:** the station pairs with FilMaNH (version 1.2.9 or later): in FilMaNH under
+**Settings › Station** turn on “Allow station”, tap the computer on the station, check that both show the same 6-digit
+code, then click **Allow** on the computer. No phone is needed.
 
-**Standalone**, the station connects to the printers itself and keeps the inventory. That suits you if the computer
-isn't always on.
+**This station as main device:** the station connects to the printers itself and keeps the inventory. That suits you
+if the computer isn't always on.
 
 **Station as main device (FilMaNH 1.4.0 or later):** If you already use FilMaNH, you can transfer all data to the
 station – spools, prints, projects, photos and access codes. The station then works on its own, and FilMaNH on the
@@ -158,12 +158,13 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 
 ## How it works together
 
-- **FilMaNH on Mac and Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH) is the program on the computer.
-  With a computer, the station uses its inventory; as main device, the computer shows the station's state. If one of
-  the devices can no longer find the other at its address (new address from the router, Wi-Fi instead of cable), it
-  searches for it on its own.
-- **Phone (Android and iPhone):** The FilMaNH apps pair with the main device – the computer or, when the station
-  works on its own, the station (QR code under **Settings**). Scan spools, put them in slots, weigh, view printers.
+- **FilMaNH on Mac and Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH) is the program on the computer. If
+  the computer is the main device, the station uses its inventory; if the station is the main device, the computer
+  shows its state. If one of the devices can no longer find the other at its address (new address from the router,
+  Wi-Fi instead of cable), it searches for it on its own.
+- **Phone (Android and iPhone):** The FilMaNH apps pair with the main device – the computer or, when the station works
+  on its own, the station (QR code under **Settings › Computers and phones**). Scan spools, put them in slots, weigh,
+  view printers.
 - **Printers:** The station only reads the printers. On the printer it only switches the chamber light, and on the
   Snapmaker U1 also the camera while the live view is open. It deletes files on the printer's storage only after you
   confirm, and never during a print. LAN mode or developer mode is not needed.
@@ -197,14 +198,14 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
    **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
 3. Put the card in the Pi, connect the display, scale and label printer, power on.
-4. The station starts straight into setup: language, country and time zone, Wi-Fi (not needed with a cable), then
-   **With computer** or **Standalone**.
+4. The station starts straight into setup: language, country and time zone, Wi-Fi (not needed with a cable), then the
+   **Main device**: **This station** or **Computer**.
 
-The station looks for **updates** itself, every hour; tap the version number at the bottom of **Settings** to check right
-away. If there's a new version, the version number next to “FilMaNH Station” at the top turns red, and workshop mode
-shows the hint too; it is installed with a tap under **Settings**. An update is just the program (about 10 MB), not a
-new image. Updates are signed, and the station checks this before installing. Raspberry Pi OS installs system security
-updates itself.
+The station looks for **updates** itself, every hour; to check right away, use **Check for updates** under
+**Settings › System**. If there's a new version, the version number next to “FilMaNH Station” at the top turns red,
+and workshop mode shows the hint too; it is installed with a tap under **Settings › System**. An update is just the
+program (about 10 MB), not a new image. Updates are signed, and the station checks this before installing. Raspberry
+Pi OS installs system security updates itself.
 
 ## Privacy
 
