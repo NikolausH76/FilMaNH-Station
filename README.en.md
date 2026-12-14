@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.1/filmanh-station-0.7.1.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
   <a href="#case-to-print"><img src="https://img.shields.io/badge/Case-soon_on_MakerWorld-2A59D6?style=for-the-badge" alt="Case: soon on MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
@@ -193,7 +193,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 
 ## Flash the image and set up
 
-1. Download the image: [`filmanh-station-0.7.1.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.1/filmanh-station-0.7.1.img.xz) (about 890 MB). Not every version comes with a new
+1. Download the image: [`filmanh-station-0.7.2.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz) (about 890 MB). Not every version comes with a new
    image – after setup, the station fetches the latest version itself.
 2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
    **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
