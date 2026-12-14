@@ -193,7 +193,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 
 ## Flash the image and set up
 
-1. Download the image: [`filmanh-station-0.7.1.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.1/filmanh-station-0.7.1.img.xz) (about 780 MB). Not every version comes with a new
+1. Download the image: [`filmanh-station-0.7.1.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.1/filmanh-station-0.7.1.img.xz) (about 890 MB). Not every version comes with a new
    image – after setup, the station fetches the latest version itself.
 2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
    **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
@@ -204,7 +204,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 The station looks for **updates** itself, every hour; to check right away, use **Check for updates** under
 **Settings › System**. If there's a new version, the version number next to “FilMaNH Station” at the top turns red,
 and workshop mode shows the hint too; it is installed with a tap under **Settings › System**. An update is just the
-program (about 10 MB), not a new image. Updates are signed, and the station checks this before installing. Raspberry
+program (about 20 MB), not a new image. Updates are signed, and the station checks this before installing. Raspberry
 Pi OS installs system security updates itself.
 
 ## Privacy
