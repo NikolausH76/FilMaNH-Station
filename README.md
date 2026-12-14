@@ -51,7 +51,7 @@ Einrichtung per Kommandozeile.
 |---|---|---|
 | Wer liest die Drucker aus | FilMaNH auf dem Rechner | die Station |
 | Wo liegen Spulen und Drucke | auf dem Rechner | auf der Station |
-| Was die Station tut | wiegen, Spulen anlegen, Etiketten, Drucker ansehen | alles: Drucker, Buchen, Verlauf, Projekte, Kosten, Auswertung |
+| Was die Station kann | alles wie allein (ab FilMaNH 1.9.0) | alles: Drucker, Buchen, Verlauf, Projekte, Verkauf, Kosten, Auswertung |
 | Rechner muss laufen | ja | nein |
 
 **Mit Rechner** koppelt sich die Station mit FilMaNH (ab Version 1.2.9): In FilMaNH unter **Einstellungen ›
@@ -63,8 +63,7 @@ nicht immer läuft.
 
 **Station als Hauptgerät (ab FilMaNH 1.4.0):** Wer schon mit FilMaNH arbeitet, kann alle Daten auf die Station
 übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf
-dem Rechner zeigt ihren Stand an: Spulen, Drucker mit Live-Stand, Verlauf, Auswertung. Ändern geht dann nur an der
-Station. Mit **Zurückholen** wird der Rechner jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio bringt der
+dem Rechner kann alles wie vorher; was dort geändert wird, gilt auf der Station. Mit **Zurückholen** wird der Rechner jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio bringt der
 Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 
 ## Funktionen
@@ -103,21 +102,23 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 
 - Laufender Druck mit Restzeit, Spulen in AMS und Slots, Hinweise des Druckers
 - **Live-Bild** der Druckerkamera; **Alle Drucker anzeigen** zeigt alle Kameras gleichzeitig als Kacheln
-- Allein: Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
-- Bambu Lab (A1, P1, P2S, X1, H2) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman,
-  Spulen per NFC-Aufkleber zuordnen)
+- Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
+- **Druckdatei prüfen:** Reichen die Spulen, was kostet der Druck?
+- Bambu Lab (A1, P1, P2S, X1, H2, H3C) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman,
+  Spulen per NFC-Aufkleber zuordnen); experimentell auch Klipper, Creality und Prusa
 
 </td>
 <td width="50%" valign="top">
 
 <img src="bilder/druck.png" alt="Druck">
 
-### Verlauf und Drucke (allein)
+### Verlauf und Drucke
 
 - Jeder Druck mit Vorschaubild, 3D-Ansicht, Zeitraffer, Filamenten, Kosten (Material, Strom, Maschine) und Meldungen
   des Druckers; der Verlauf lässt sich nach Drucker filtern
 - Offene Drucke entscheiden und buchen, Buchung zurücknehmen, als Ausschuss markieren, Notiz, Projekt
-- Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag
+- Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag; Verkauf mit Rechnungen, Angeboten, Kunden und
+  Umsatz (Belege schreiben am Rechner)
 - Auswertung: Drucke, Filament, Kosten, Ausschuss und Spülabfall, Kosten je Monat, je Material, je Drucker und die
   teuersten Modelle – für 30 Tage, das Jahr oder alles
 
@@ -132,7 +133,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 
 - Rest, Lagerort, Öffnungs- und Trockendatum, Verlauf je Spule; alles bearbeiten, auch die Nummer (z.B. für ein
   eigenes Lagersystem)
-- Etiketten auf dem Brother QL per USB, mit Nummer, Farbe und QR-Code
+- Etiketten mit Nummer, Farbe und QR-Code: Brother QL per USB, Dymo LabelWriter und andere Etikettendrucker, auch auf
+  A4-Bögen
 - **Nachkaufen:** was unter Mindestbestand ist und was nach dem Verbrauch bald leer wird
 
 </td>
@@ -150,6 +152,8 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 </td>
 </tr>
 </table>
+
+Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/station.md) – auch an der Station selbst unter dem Fragezeichen.
 
 ## Zusammenspiel
 
@@ -215,8 +219,8 @@ für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Sta
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
 - **Spoolman** am Snapmaker U1 (Extended Firmware)
-- **NFC-Aufkleber** am Snapmaker U1 (Extended Firmware): Spulen über den Aufkleber den Köpfen zuordnen – noch nicht
-  mit einem echten Aufkleber
+- **Dymo LabelWriter** und andere Etikettendrucker mit Treiber – geprüft mit einem Bürodrucker im Netz auf A4-Bögen
+- **Klipper, Creality und Prusa** (experimentell) und **Bambu H3C** – noch an keinem eigenen Gerät
 
 Wer etwas davon nutzt: Eine kurze [Rückmeldung](https://github.com/NikolausH76/FilMaNH-Station/issues) hilft.
 

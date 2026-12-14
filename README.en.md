@@ -51,7 +51,7 @@ setup.
 |---|---|---|
 | Who reads the printers | FilMaNH on the computer | the station |
 | Where spools and prints live | on the computer | on the station |
-| What the station does | weigh, add spools, labels, view printers | everything: printers, deductions, history, projects, costs, statistics |
+| What the station can do | everything it can do standalone (from FilMaNH 1.9.0) | everything: printers, deductions, history, projects, sales, costs, statistics |
 | Computer must be running | yes | no |
 
 **With computer**, the station pairs with FilMaNH (version 1.2.9 or later): in FilMaNH under **Settings › Station**
@@ -63,8 +63,7 @@ isn't always on.
 
 **Station as main device (FilMaNH 1.4.0 or later):** If you already use FilMaNH, you can transfer all data to the
 station – spools, prints, projects, photos and access codes. The station then works on its own, and FilMaNH on the
-computer shows its state: spools, printers with live status, history, statistics. Changes are then made on the
-station only. **Bring back** makes the computer the main device again at any time. The computer keeps forwarding
+computer can do everything as before; what you change there applies on the station. **Bring back** makes the computer the main device again at any time. The computer keeps forwarding
 print files from Bambu Studio to the station so it knows the usage per spool.
 
 ## Features
@@ -104,21 +103,23 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 
 - Current print with time left, spools in the AMS and slots, printer messages
 - **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles
-- Standalone: chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
-- Bambu Lab (A1, P1, P2S, X1, H2) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman,
-  assigning spools via NFC tags)
+- Chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
+- **Check print file:** are the spools enough, what does the print cost?
+- Bambu Lab (A1, P1, P2S, X1, H2, H3C) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman,
+  assigning spools via NFC tags); experimentally also Klipper, Creality and Prusa
 
 </td>
 <td width="50%" valign="top">
 
 <img src="images/druck.png" alt="Print">
 
-### History and prints (standalone)
+### History and prints
 
 - Every print with preview, 3D view, timelapse, filaments, costs (material, power, machine) and printer messages; the
   history can be filtered by printer
 - Decide and book open prints, undo a deduction, mark as waste, note, project
-- Projects with a selling price from costs, labour and markup
+- Projects with a selling price from costs, labour and markup; sales with invoices, quotes, customers and revenue
+  (documents are written on the computer)
 - Statistics: prints, filament, costs, waste and purge waste, costs per month, per material, per printer and the most
   expensive models – for 30 days, the year or everything
 
@@ -133,7 +134,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 
 - Remaining amount, location, opened and dried date, history per spool; edit everything, including the number (e.g.
   for your own storage system)
-- Labels on a Brother QL via USB, with number, colour and QR code
+- Labels with number, colour and QR code: Brother QL via USB, Dymo LabelWriter and other label printers, also on A4
+  sheets
 - **Reorder:** what's below minimum stock and what will run out soon at the current usage
 
 </td>
@@ -151,6 +153,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 </td>
 </tr>
 </table>
+
+Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/blob/main/handbook/station.md) – also on the station itself under the question mark.
 
 ## How it works together
 
@@ -214,8 +218,9 @@ access codes are stored encrypted on the station.
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
 - **Spoolman** on the Snapmaker U1 (Extended firmware)
-- **NFC tags** on the Snapmaker U1 (Extended firmware): assigning spools to the toolheads via the tag – not yet with
-  a real tag
+- **Dymo LabelWriter** and other label printers with a driver – tested with an office printer on the network on A4
+  sheets
+- **Klipper, Creality and Prusa** (experimental) and **Bambu H3C** – not yet on a device of our own
 
 If you use any of these, a short [report](https://github.com/NikolausH76/FilMaNH-Station/issues) helps.
 
