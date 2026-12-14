@@ -141,14 +141,16 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 </td>
 <td width="50%" valign="top">
 
-<img src="images/werkstatt.png" alt="Workshop mode">
+<img src="images/werkstatt.png" alt="Idle screen">
 
-### Workshop mode
+### Idle screen
 
-- After 3 minutes without a touch: clock and all prints in large type, readable from a few metres
-- On entering and then once a minute, the intro video plays – against screen burn-in
+- After 3 minutes without a touch: running prints in large type, readable from a few metres; otherwise the clock and
+  – with a place set – the weather
+- The weather as a moving picture above a landscape that changes with the seasons
 - The progress bar in the colour of the filament that's printing right now
-- With no print running, the display goes dark after 15 minutes
+- How many metres of filament are left to print to HQ 49504 – and then back home
+- With no print running, the display goes dark after an hour (adjustable)
 
 </td>
 </tr>
@@ -185,7 +187,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 ## Case to print
 
 <p align="center">
-  <img src="fotos/station-werkstatt.jpg" width="640" alt="Printed case with stand, workshop mode">
+  <img src="fotos/station-werkstatt.jpg" width="640" alt="Printed case with stand, idle screen">
 </p>
 
 > [!NOTE]
@@ -203,7 +205,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 
 The station looks for **updates** itself, every hour; to check right away, use **Check for updates** under
 **Settings › System**. If there's a new version, the version number next to “FilMaNH Station” at the top turns red,
-and workshop mode shows the hint too; it is installed with a tap under **Settings › System**. An update is just the
+and the idle screen shows the hint too; it is installed with a tap under **Settings › System**. An update is just the
 program (about 20 MB), not a new image. Updates are signed, and the station checks this before installing. Raspberry
 Pi OS installs system security updates itself.
 

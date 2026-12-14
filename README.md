@@ -62,9 +62,10 @@ gleichen 6-stelligen Code prüfen, am Rechner **Erlauben**. Ein Handy braucht ma
 wenn der Rechner nicht immer läuft.
 
 **Station als Hauptgerät (ab FilMaNH 1.4.0):** Wer schon mit FilMaNH arbeitet, kann alle Daten auf die Station
-übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf
-dem Rechner kann alles wie vorher; was dort geändert wird, gilt auf der Station. Mit **Zurückholen** wird der Rechner jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio bringt der
-Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
+übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf dem
+Rechner kann alles wie vorher; was dort geändert wird, gilt auf der Station. Mit **Zurückholen** wird der Rechner
+jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio bringt der Rechner weiter zur Station, damit sie den
+Verbrauch je Spule kennt.
 
 ## Funktionen
 
@@ -140,14 +141,15 @@ Rechner weiter zur Station, damit sie den Verbrauch je Spule kennt.
 </td>
 <td width="50%" valign="top">
 
-<img src="bilder/werkstatt.png" alt="Werkstattmodus">
+<img src="bilder/werkstatt.png" alt="Ruhe-Anzeige">
 
-### Werkstattmodus
+### Ruhe-Anzeige
 
-- Nach 3 Minuten ohne Berührung: Uhr und alle Drucke groß, lesbar aus ein paar Metern
-- Beim Wechsel und danach jede Minute einmal das Startvideo – gegen Einbrennen des Bildschirms
+- Nach 3 Minuten ohne Berührung: laufende Drucke groß, lesbar aus ein paar Metern; sonst Uhr und – mit gewähltem Ort – das Wetter
+- Das Wetter als bewegtes Bild über einer Landschaft, die sich mit den Jahreszeiten ändert
 - Der Fortschrittsbalken in der Farbe des Filaments, das gerade druckt
-- Ohne laufenden Druck wird das Display nach 15 Minuten dunkel
+- Wie viele Meter Filament noch zu drucken sind bis zum Headquarter 49504 – und danach zurück nach Hause
+- Ohne laufenden Druck wird das Display nach einer Stunde dunkel (einstellbar)
 
 </td>
 </tr>
@@ -184,7 +186,7 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 ## Gehäuse zum Drucken
 
 <p align="center">
-  <img src="fotos/station-werkstatt.jpg" width="640" alt="Gedrucktes Gehäuse mit Standfuß, Werkstattmodus">
+  <img src="fotos/station-werkstatt.jpg" width="640" alt="Gedrucktes Gehäuse mit Standfuß, Ruhe-Anzeige">
 </p>
 
 > [!NOTE]
@@ -201,11 +203,11 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 4. Die Station startet direkt in die Einrichtung: Sprache, Land und Zeitzone, WLAN (mit Kabel geht es ohne), dann das
    **Hauptgerät**: **Diese Station** oder **Rechner**.
 
-**Updates** sucht die Station selbst, jede Stunde; sofort geht es unter **Einstellungen › System** mit
-**Nach Updates suchen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch der
-Werkstattmodus zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen › System**. Ein Update ist nur
-das Programm (etwa 20 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen.
-Sicherheitsupdates des Systems spielt Raspberry Pi OS selbst ein.
+**Updates** sucht die Station selbst, jede Stunde; sofort geht es unter **Einstellungen › System** mit **Nach Updates
+suchen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch die Ruhe-Anzeige
+zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen › System**. Ein Update ist nur das Programm
+(etwa 20 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen. Sicherheitsupdates
+des Systems spielt Raspberry Pi OS selbst ein.
 
 ## Datenschutz
 
