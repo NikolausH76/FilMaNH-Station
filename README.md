@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
-  <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/Gehäuse-bald_auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse: auf MakerWorld"></a>
+  <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/Gehäuse-auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse auf MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
 
@@ -176,7 +176,7 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 |---|---|
 | **Raspberry Pi 4** | ab 2 GB, damit geprüft. Ein Raspberry Pi 5 sollte gehen (nicht geprüft). |
 | **microSD-Karte** | ab 16 GB |
-| **7-Zoll-HDMI-Touch-Display, 1024 × 600** | Touch über USB. Das Image ist auf 1024 × 600 eingestellt. Das Gehäuse passt zu Displays mit einer Platine von 165 × 106 mm und 154 × 86 mm Bildfläche. |
+| **7-Zoll-HDMI-Touch-Display, 1024 × 600** | Touch über USB. Das Image ist auf 1024 × 600 eingestellt. Das Gehäuse passt zu Displays mit einer Platine von 165 × 106 mm und 154 × 86 mm Bildfläche. Für das Raspberry Pi Touch Display 2 (7 Zoll) gibt es eine eigene Version. |
 | **Netzteil** | offizielles USB-C-Netzteil für den Pi 4 (5,1 V, 3 A). Braucht das Display mehr Strom, als der Pi über USB abgibt: ein USB-Hub mit eigenem Netzteil. |
 | **Waage** (optional) | Dymo M5 per USB (andere USB-Waagen von Dymo sollten gehen). Sie schaltet sich nach 3 Minuten selbst ab; die Station zeigt dann „Waage aus“. |
 | **Etikettendrucker** (optional) | Brother QL per USB, z. B. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
@@ -189,8 +189,10 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
   <img src="fotos/station-werkstatt.jpg" width="640" alt="Gedrucktes Gehäuse mit Standfuß, Ruhe-Anzeige">
 </p>
 
-> [!NOTE]
-> Die Druckdateien für das [Gehäuse](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause) hier. 
+Die Druckdateien gibt es kostenlos auf [MakerWorld](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause), in zwei Versionen:
+
+- für ein 7-Zoll-HDMI-Touch-Display mit 1024 × 600 (Maße unter [Was man braucht](#was-man-braucht))
+- für das Raspberry Pi Touch Display 2 mit 7 Zoll
 
 ## Image aufspielen und einrichten
 

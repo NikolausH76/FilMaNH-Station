@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
-  <a href="#case-to-print"><img src="https://img.shields.io/badge/Case-soon_on_MakerWorld-2A59D6?style=for-the-badge" alt="Case: soon on MakerWorld"></a>
+  <a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="https://img.shields.io/badge/Case-on_MakerWorld-2A59D6?style=for-the-badge" alt="Case on MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
 
@@ -177,7 +177,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 |---|---|
 | **Raspberry Pi 4** | 2 GB or more, tested with it. A Raspberry Pi 5 should work (not tested). |
 | **microSD card** | 16 GB or more |
-| **7-inch HDMI touch display, 1024 × 600** | Touch via USB. The image is set to 1024 × 600. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. |
+| **7-inch HDMI touch display, 1024 × 600** | Touch via USB. The image is set to 1024 × 600. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. There is a separate version for the 7-inch Raspberry Pi Touch Display 2. |
 | **Power supply** | official USB-C power supply for the Pi 4 (5.1 V, 3 A). If the display needs more power than the Pi provides over USB: a USB hub with its own power supply. |
 | **Scale** (optional) | Dymo M5 via USB (other Dymo USB scales should work). It switches itself off after 3 minutes; the station then shows “Scale off”. |
 | **Label printer** (optional) | Brother QL via USB, e.g. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
@@ -190,8 +190,10 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
   <img src="fotos/station-werkstatt.jpg" width="640" alt="Printed case with stand, idle screen">
 </p>
 
-> [!NOTE]
-> The print files for the case are being revised. The link to MakerWorld will follow shortly.
+The print files are available free of charge on [MakerWorld](https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure), in two versions:
+
+- for a 7-inch HDMI touch display with 1024 × 600 (dimensions under [What you need](#what-you-need))
+- for the 7-inch Raspberry Pi Touch Display 2
 
 ## Flash the image and set up
 
