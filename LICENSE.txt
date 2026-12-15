@@ -8,12 +8,8 @@ Der Verkauf der Software der FilMaNH Station (auch als Teil des Images) ist ohne
 schriftliche Erlaubnis nicht gestattet; die Rechte an den Bausteinen Dritter bleiben
 davon unberührt.
 
-Gehäuse: Die Dateien im Ordner „gehaeuse“ stehen unter der Lizenz Creative Commons
-Namensnennung – Nicht kommerziell – Weitergabe unter gleichen Bedingungen 4.0
-International (CC BY-NC-SA 4.0):
-https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de
-Namensnennung: „FilMaNH Station – N. Hass“ mit Link auf
-https://github.com/NikolausH76/FilMaNH-Station
+Gehäuse: Die Druckdateien gibt es auf MakerWorld. Es gilt die dort angegebene Lizenz.
+https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause
 
 Alles wird ohne Gewähr bereitgestellt. Für Schäden an Druckern, Geräten, Material
 oder Daten wird keine Haftung übernommen, soweit gesetzlich zulässig.
@@ -37,11 +33,8 @@ or parts of it is not permitted without written permission. Selling the FilMaNH
 Station software (also as part of the image) is not permitted without written
 permission; the rights to third-party components are not affected.
 
-Case: The files in the folder "gehaeuse" are licensed under Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0):
-https://creativecommons.org/licenses/by-nc-sa/4.0/
-Attribution: "FilMaNH Station – N. Hass" with a link to
-https://github.com/NikolausH76/FilMaNH-Station
+Case: The print files are available on MakerWorld. The license stated there applies.
+https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure
 
 Everything is provided without warranty. To the extent permitted by law, no
 liability is accepted for damage to printers, devices, material or data.

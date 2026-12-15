@@ -241,8 +241,8 @@ Bitte als [Issue](https://github.com/NikolausH76/FilMaNH-Station/issues) melden.
 
 ---
 
-© 2026 N. Hass. Kostenlos nutzbar, alle Rechte vorbehalten; der Quellcode ist nicht öffentlich. Gehäuse: CC BY-NC-SA 4.0.
-*Free to use, all rights reserved; the source code is not public. Case: CC BY-NC-SA 4.0.* ([Lizenz / License](LICENSE.txt))
+© 2026 N. Hass. Kostenlos nutzbar, alle Rechte vorbehalten; der Quellcode ist nicht öffentlich. Gehäuse: Lizenz siehe MakerWorld.
+*Free to use, all rights reserved; the source code is not public. Case: see MakerWorld for the license.* ([Lizenz / License](LICENSE.txt))
 
 Das Image enthält Raspberry Pi OS und freie Software unter ihren eigenen Lizenzen: [Fremde Bausteine](FREMDE-BAUSTEINE.txt).
 *The image contains Raspberry Pi OS and free software under their own licenses.*
