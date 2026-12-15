@@ -64,7 +64,7 @@ if the computer isn't always on.
 **Station as main device (FilMaNH 1.4.0 or later):** If you already use FilMaNH, you can transfer all data to the
 station – spools, prints, projects, photos and access codes. The station then works on its own, and FilMaNH on the
 computer can do everything as before; what you change there applies on the station. **Bring back** makes the computer the main device again at any time. The computer keeps forwarding
-print files from Bambu Studio to the station so it knows the usage per spool.
+print files from Bambu Studio and OrcaSlicer to the station so it knows the usage per spool.
 
 ## Features
 
@@ -106,7 +106,8 @@ print files from Bambu Studio to the station so it knows the usage per spool.
 - Chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
 - **Check print file:** are the spools enough, what does the print cost?
 - Bambu Lab (A1, P1, P2S, X1, H2, H3C) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman,
-  assigning spools via NFC tags); experimentally also Klipper, Creality and Prusa
+  assigning spools via NFC tags); experimentally also Klipper, Creality, Prusa,
+  Anycubic, Elegoo and Flashforge
 
 </td>
 <td width="50%" valign="top">
@@ -166,10 +167,12 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
   Wi-Fi instead of cable), it searches for it on its own.
 - **Phone (Android and iPhone):** The FilMaNH apps pair with the main device – the computer or, when the station works
   on its own, the station (QR code under **Settings › Computers and phones**). Scan spools, put them in slots, weigh,
-  view printers.
-- **Printers:** The station only reads the printers. On the printer it only switches the chamber light, and on the
-  Snapmaker U1 also the camera while the live view is open. It deletes files on the printer's storage only after you
-  confirm, and never during a print. LAN mode or developer mode is not needed.
+  view printers and live images, book prints, projects, invoices and orders.
+- **Printers:** The station only reads the printers. On the printer it only switches the chamber light and, on
+  some printers, the camera for the live view. It deletes files on the printer's storage only after you confirm, and
+  never during a print. Bambu Lab and the Snapmaker U1 need neither LAN mode nor developer mode; Anycubic, the Elegoo
+  Centauri Carbon 2 and usually Flashforge only work in LAN mode ([Other
+  printers](https://github.com/NikolausH76/FilMaNH/blob/main/handbook/README.md#other-printers-experimental)).
 
 ## What you need
 
@@ -214,8 +217,10 @@ Pi OS installs system security updates itself.
 ## Privacy
 
 Your data stays with you: on the station or on your computer – no account, no cloud, no analytics. The station only
-goes online for its updates (here on GitHub), for Raspberry Pi OS security updates and for the time. The printers'
-access codes are stored encrypted on the station.
+goes online for its updates and the filament catalog (both on GitHub), for Raspberry Pi OS security updates, for the
+time, for a shop link and – if you choose a place – for the weather from Open-Meteo. It only connects to Spoolman if you
+set that up. The printers' access codes are stored encrypted on the station. More:
+[privacy statement](https://github.com/NikolausH76/FilMaNH/blob/main/DATENSCHUTZ.md)
 
 ## Built in, but not tested yet
 
@@ -225,7 +230,8 @@ access codes are stored encrypted on the station.
 - **Spoolman** on the Snapmaker U1 (Extended firmware)
 - **Dymo LabelWriter** and other label printers with a driver – tested with an office printer on the network on A4
   sheets
-- **Klipper, Creality and Prusa** (experimental) and **Bambu H3C** – not yet on a device of our own
+- **Klipper, Creality, Prusa, Anycubic, Elegoo and Flashforge** (experimental) and **Bambu H3C** – not yet on a device
+  of our own
 
 If you use any of these, a short [report](https://github.com/NikolausH76/FilMaNH-Station/issues) helps.
 

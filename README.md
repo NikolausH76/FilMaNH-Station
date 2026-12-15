@@ -64,8 +64,8 @@ wenn der Rechner nicht immer läuft.
 **Station als Hauptgerät (ab FilMaNH 1.4.0):** Wer schon mit FilMaNH arbeitet, kann alle Daten auf die Station
 übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf dem
 Rechner kann alles wie vorher; was dort geändert wird, gilt auf der Station. Mit **Zurückholen** wird der Rechner
-jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio bringt der Rechner weiter zur Station, damit sie den
-Verbrauch je Spule kennt.
+jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio und OrcaSlicer bringt der Rechner weiter zur Station,
+damit sie den Verbrauch je Spule kennt.
 
 ## Funktionen
 
@@ -106,7 +106,8 @@ Verbrauch je Spule kennt.
 - Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
 - **Druckdatei prüfen:** Reichen die Spulen, was kostet der Druck?
 - Bambu Lab (A1, P1, P2S, X1, H2, H3C) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman,
-  Spulen per NFC-Aufkleber zuordnen); experimentell auch Klipper, Creality und Prusa
+  Spulen per NFC-Aufkleber zuordnen); experimentell auch Klipper, Creality, Prusa,
+  Anycubic, Elegoo und Flashforge
 
 </td>
 <td width="50%" valign="top">
@@ -165,10 +166,12 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
   statt Kabel), sucht es von selbst danach.
 - **Handy (Android und iPhone):** Die FilMaNH-Apps koppeln sich mit dem Hauptgerät – mit dem Rechner oder, wenn die
   Station allein arbeitet, mit der Station (QR-Code unter **Einstellungen › Rechner und Handys**). Spulen scannen, in
-  Slots legen, wiegen, Drucker ansehen.
-- **Drucker:** Die Station liest die Drucker nur aus. Am Drucker schaltet sie nur das Innenlicht, beim Snapmaker U1
-  dazu die Kamera, solange das Live-Bild offen ist. Dateien auf dem Druckerspeicher löscht sie nur nach Bestätigung
-  und nie während eines Drucks. LAN-Modus oder Entwicklermodus braucht es nicht.
+  Slots legen, wiegen, Drucker und Live-Bild ansehen, Drucke buchen, Projekte, Rechnungen und Aufträge.
+- **Drucker:** Die Station liest die Drucker nur aus. Am Drucker schaltet sie nur das Innenlicht und bei
+  manchen Druckern die Kamera für das Live-Bild. Dateien auf dem Druckerspeicher löscht sie nur nach Bestätigung und nie
+  während eines Drucks. Bei Bambu Lab und am Snapmaker U1 braucht es weder LAN-Modus noch Entwicklermodus; Anycubic, der
+  Elegoo Centauri Carbon 2 und meist auch Flashforge gehen nur im LAN-Modus ([Weitere
+  Drucker](https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/README.md#weitere-drucker-experimentell)).
 
 ## Was man braucht
 
@@ -214,8 +217,11 @@ des Systems spielt Raspberry Pi OS selbst ein.
 ## Datenschutz
 
 Die Daten bleiben bei dir: auf der Station oder auf deinem Rechner – kein Konto, keine Cloud, keine Analyse. Ins
-Internet geht die Station nur für ihre Updates (hier auf GitHub), für die Sicherheitsupdates von Raspberry Pi OS und
-für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Station.
+Internet geht die Station nur für ihre Updates und den Filament-Katalog (beides auf GitHub), für die
+Sicherheitsupdates von Raspberry Pi OS, für die Uhrzeit, für einen Shop-Link und – wenn du einen Ort wählst – für das
+Wetter von Open-Meteo. Mit Spoolman verbindet sie sich nur, wenn du das einrichtest. Die Zugangscodes der Drucker liegen
+verschlüsselt auf der Station. Mehr dazu:
+[Datenschutzerklärung](https://github.com/NikolausH76/FilMaNH/blob/main/DATENSCHUTZ.md)
 
 ## Eingebaut, aber noch nicht getestet
 
@@ -224,7 +230,8 @@ für die Uhrzeit. Die Zugangscodes der Drucker liegen verschlüsselt auf der Sta
   anzeigen**
 - **Spoolman** am Snapmaker U1 (Extended Firmware)
 - **Dymo LabelWriter** und andere Etikettendrucker mit Treiber – geprüft mit einem Bürodrucker im Netz auf A4-Bögen
-- **Klipper, Creality und Prusa** (experimentell) und **Bambu H3C** – noch an keinem eigenen Gerät
+- **Klipper, Creality, Prusa, Anycubic, Elegoo und Flashforge** (experimentell) und **Bambu H3C** – noch an keinem
+  eigenen Gerät
 
 Wer etwas davon nutzt: Eine kurze [Rückmeldung](https://github.com/NikolausH76/FilMaNH-Station/issues) hilft.
 

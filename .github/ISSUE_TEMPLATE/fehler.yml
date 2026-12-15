@@ -9,18 +9,17 @@ body:
     id: version
     attributes:
       label: Station-Version / Station version
-      description: Einstellungen, unten / Settings, at the bottom
-      placeholder: "0.2.0"
+      description: Einstellungen › System / Settings › System
+      placeholder: "0.9.0"
     validations:
       required: true
   - type: dropdown
     id: mode
     attributes:
-      label: Betriebsart / Mode
+      label: Hauptgerät / Main device
       options:
-        - Mit Rechner / With computer
-        - Allein / Standalone
-        - Allein als Hauptgerät / Standalone as main device
+        - Diese Station / This station
+        - Rechner / Computer
     validations:
       required: true
   - type: input
@@ -28,7 +27,7 @@ body:
     attributes:
       label: FilMaNH-Version am Rechner / FilMaNH version on the computer
       description: Nur wenn ein Rechner gekoppelt ist. / Only if a computer is paired.
-      placeholder: "1.4.4, macOS"
+      placeholder: "2.1.0, macOS"
   - type: input
     id: hardware
     attributes:
@@ -38,7 +37,7 @@ body:
     id: printer
     attributes:
       label: Drucker und Firmware / Printer and firmware
-      placeholder: "z.B. / e.g. A1 mini 01.08.01.00 mit AMS lite / with AMS lite, Snapmaker U1 2.1.2"
+      placeholder: "z.B. / e.g. A1 mini 01.08.01.00 mit AMS lite / with AMS lite, Snapmaker U1 2.1.2, Anycubic Kobra S1"
   - type: textarea
     id: what
     attributes:
