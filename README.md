@@ -137,6 +137,8 @@ damit sie den Verbrauch je Spule kennt.
   eigenes Lagersystem)
 - Etiketten mit Nummer, Farbe und QR-Code: Brother QL per USB, Dymo LabelWriter und andere Etikettendrucker, auch auf
   A4-Bögen
+- **NFC-Leser:** Spule davorhalten öffnet sie; Aufkleber beschreiben, Original-Spulen von Bambu Lab und Snapmaker mit
+  ihrem eingebauten Chip anlegen – ohne etwas einzutippen
 - **Nachkaufen:** was unter Mindestbestand ist und was nach dem Verbrauch bald leer wird
 
 </td>
@@ -184,6 +186,7 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 | **Waage** (optional) | Dymo M5 per USB (andere USB-Waagen von Dymo sollten gehen). Sie schaltet sich nach 3 Minuten selbst ab; die Station zeigt dann „Waage aus“. |
 | **Etikettendrucker** (optional) | Brother QL per USB, z. B. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
 | **Barcode-Scanner** (optional) | jeder USB-Scanner, der wie eine Tastatur tippt: FilMaNH-Etiketten und EAN-Codes |
+| **NFC-Leser** (optional) | Modul PN532 (V3) an der Stiftleiste des Pi, 4 Kabel; Anschluss im [Handbuch](https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/station.md#nfc-leser) |
 | **Gehäuse** (optional) | zum Selberdrucken, siehe unten |
 
 ## Gehäuse zum Drucken
@@ -228,7 +231,7 @@ verschlüsselt auf der Station. Mehr dazu:
 - **Raspberry Pi 5** und andere Displays als 7 Zoll mit 1024 × 600
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
-- **Spoolman** am Snapmaker U1 (Extended Firmware)
+- **NFC-Leser im Gehäuse** – geprüft ist er offen am Raspberry Pi 4
 - **Dymo LabelWriter** und andere Etikettendrucker mit Treiber – geprüft mit einem Bürodrucker im Netz auf A4-Bögen
 - **Klipper, Creality, Prusa, Anycubic, Elegoo und Flashforge** (experimentell) und **Bambu H3C** – noch an keinem
   eigenen Gerät

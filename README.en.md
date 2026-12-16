@@ -137,6 +137,8 @@ print files from Bambu Studio and OrcaSlicer to the station so it knows the usag
   for your own storage system)
 - Labels with number, colour and QR code: Brother QL via USB, Dymo LabelWriter and other label printers, also on A4
   sheets
+- **NFC reader:** holding a spool to it opens the spool; write tags, create original Bambu Lab and Snapmaker spools
+  from their built-in chip – without typing
 - **Reorder:** what's below minimum stock and what will run out soon at the current usage
 
 </td>
@@ -185,6 +187,7 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 | **Scale** (optional) | Dymo M5 via USB (other Dymo USB scales should work). It switches itself off after 3 minutes; the station then shows “Scale off”. |
 | **Label printer** (optional) | Brother QL via USB, e.g. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
 | **Barcode scanner** (optional) | any USB scanner that types like a keyboard: FilMaNH labels and EAN codes |
+| **NFC reader** (optional) | PN532 module (V3) on the pin header of the Pi, 4 wires; see the [manual](https://github.com/NikolausH76/FilMaNH/blob/main/handbook/station.md#nfc-reader) for wiring |
 | **Case** (optional) | to print yourself, see below |
 
 ## Case to print
@@ -227,7 +230,7 @@ set that up. The printers' access codes are stored encrypted on the station. Mor
 - **Raspberry Pi 5** and displays other than 7 inch with 1024 × 600
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
-- **Spoolman** on the Snapmaker U1 (Extended firmware)
+- **NFC reader inside the case** – tested uncovered on a Raspberry Pi 4
 - **Dymo LabelWriter** and other label printers with a driver – tested with an office printer on the network on A4
   sheets
 - **Klipper, Creality, Prusa, Anycubic, Elegoo and Flashforge** (experimental) and **Bambu H3C** – not yet on a device
