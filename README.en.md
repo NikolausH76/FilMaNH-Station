@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz"><img src="https://img.shields.io/badge/Image_for_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Download the Raspberry Pi image"></a>
   <a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="https://img.shields.io/badge/Case-on_MakerWorld-2A59D6?style=for-the-badge" alt="Case on MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH/blob/main/README.en.md"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
@@ -153,7 +153,8 @@ print files from Bambu Studio and OrcaSlicer to the station so it knows the usag
 - The weather as a moving picture above a landscape that changes with the seasons
 - The progress bar in the colour of the filament that's printing right now
 - How many metres of filament are left to print to HQ 49504 – and then back home
-- With no print running, the display goes dark after an hour (adjustable)
+- With no print running, the display goes dark after an hour (adjustable) and saves power; on Touch Display 2 the
+  backlight turns off completely
 
 </td>
 </tr>
@@ -182,8 +183,8 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 |---|---|
 | **Raspberry Pi 4** | 2 GB or more, tested with it. A Raspberry Pi 5 should work (not tested). |
 | **microSD card** | 16 GB or more |
-| **7-inch HDMI touch display, 1024 × 600** | Touch via USB. The image is set to 1024 × 600. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. There is a separate version for the 7-inch Raspberry Pi Touch Display 2. |
-| **Power supply** | official USB-C power supply for the Pi 4 (5.1 V, 3 A). If the display needs more power than the Pi provides over USB: a USB hub with its own power supply. |
+| **7-inch touch display** | Both tested, with a case for each:<br>• **Raspberry Pi Touch Display 2** (7-inch): connects directly to the Pi, including power. Brightness can be set on the station.<br>• **HDMI touch display with 1024 × 600**, touch via USB. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. |
+| **Power supply** | official USB-C power supply for the Pi 4 (5.1 V, 3 A). If an HDMI display needs more power than the Pi provides over USB: a USB hub with its own power supply. |
 | **Scale** (optional) | Dymo M5 via USB (other Dymo USB scales should work). It switches itself off after 3 minutes; the station then shows “Scale off”. |
 | **Label printer** (optional) | Brother QL via USB, e.g. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
 | **Barcode scanner** (optional) | any USB scanner that types like a keyboard: FilMaNH labels and EAN codes |
@@ -198,12 +199,12 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 
 The print files are available free of charge on [MakerWorld](https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure), in two versions:
 
-- for a 7-inch HDMI touch display with 1024 × 600 (dimensions under [What you need](#what-you-need))
 - for the 7-inch Raspberry Pi Touch Display 2
+- for a 7-inch HDMI touch display with 1024 × 600 (dimensions under [What you need](#what-you-need))
 
 ## Flash the image and set up
 
-1. Download the image: [`filmanh-station-0.7.2.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz) (about 890 MB). Not every version comes with a new
+1. Download the image: [`filmanh-station-0.9.3.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz) (about 890 MB). Not every version comes with a new
    image – after setup, the station fetches the latest version itself.
 2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
    **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
@@ -227,7 +228,7 @@ set that up. The printers' access codes are stored encrypted on the station. Mor
 
 ## Built in, but not tested yet
 
-- **Raspberry Pi 5** and displays other than 7 inch with 1024 × 600
+- **Raspberry Pi 5** and displays other than the two under [What you need](#what-you-need)
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
 - **NFC reader inside the case** – tested uncovered on a Raspberry Pi 4

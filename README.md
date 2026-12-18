@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
   <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/Gehäuse-auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse auf MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
@@ -152,7 +152,8 @@ damit sie den Verbrauch je Spule kennt.
 - Das Wetter als bewegtes Bild über einer Landschaft, die sich mit den Jahreszeiten ändert
 - Der Fortschrittsbalken in der Farbe des Filaments, das gerade druckt
 - Wie viele Meter Filament noch zu drucken sind bis zum Headquarter 49504 – und danach zurück nach Hause
-- Ohne laufenden Druck wird das Display nach einer Stunde dunkel (einstellbar)
+- Ohne laufenden Druck wird das Display nach einer Stunde dunkel (einstellbar) und spart Strom; beim Touch Display 2
+  geht die Beleuchtung ganz aus
 
 </td>
 </tr>
@@ -181,8 +182,8 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 |---|---|
 | **Raspberry Pi 4** | ab 2 GB, damit geprüft. Ein Raspberry Pi 5 sollte gehen (nicht geprüft). |
 | **microSD-Karte** | ab 16 GB |
-| **7-Zoll-HDMI-Touch-Display, 1024 × 600** | Touch über USB. Das Image ist auf 1024 × 600 eingestellt. Das Gehäuse passt zu Displays mit einer Platine von 165 × 106 mm und 154 × 86 mm Bildfläche. Für das Raspberry Pi Touch Display 2 (7 Zoll) gibt es eine eigene Version. |
-| **Netzteil** | offizielles USB-C-Netzteil für den Pi 4 (5,1 V, 3 A). Braucht das Display mehr Strom, als der Pi über USB abgibt: ein USB-Hub mit eigenem Netzteil. |
+| **7-Zoll-Touch-Display** | Beide geprüft, für beide gibt es ein Gehäuse:<br>• **Raspberry Pi Touch Display 2** (7 Zoll): kommt direkt an den Pi, auch der Strom. Helligkeit an der Station einstellbar.<br>• **HDMI-Touch-Display mit 1024 × 600**, Touch über USB. Das Gehäuse passt zu Displays mit einer Platine von 165 × 106 mm und 154 × 86 mm Bildfläche. |
+| **Netzteil** | offizielles USB-C-Netzteil für den Pi 4 (5,1 V, 3 A). Braucht ein HDMI-Display mehr Strom, als der Pi über USB abgibt: ein USB-Hub mit eigenem Netzteil. |
 | **Waage** (optional) | Dymo M5 per USB (andere USB-Waagen von Dymo sollten gehen). Sie schaltet sich nach 3 Minuten selbst ab; die Station zeigt dann „Waage aus“. |
 | **Etikettendrucker** (optional) | Brother QL per USB, z. B. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
 | **Barcode-Scanner** (optional) | jeder USB-Scanner, der wie eine Tastatur tippt: FilMaNH-Etiketten und EAN-Codes |
@@ -197,12 +198,12 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 
 Die Druckdateien gibt es kostenlos auf [MakerWorld](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause), in zwei Versionen:
 
-- für ein 7-Zoll-HDMI-Touch-Display mit 1024 × 600 (Maße unter [Was man braucht](#was-man-braucht))
 - für das Raspberry Pi Touch Display 2 mit 7 Zoll
+- für ein 7-Zoll-HDMI-Touch-Display mit 1024 × 600 (Maße unter [Was man braucht](#was-man-braucht))
 
 ## Image aufspielen und einrichten
 
-1. Das Image laden: [`filmanh-station-0.7.2.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.7.2/filmanh-station-0.7.2.img.xz) (etwa 890 MB). Nicht jede Version bringt ein neues
+1. Das Image laden: [`filmanh-station-0.9.3.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz) (etwa 890 MB). Nicht jede Version bringt ein neues
    Image mit – nach dem Einrichten holt sich die Station die neueste Version selbst.
 2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die microSD-Karte schreiben:
    **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
@@ -228,7 +229,7 @@ verschlüsselt auf der Station. Mehr dazu:
 
 ## Eingebaut, aber noch nicht getestet
 
-- **Raspberry Pi 5** und andere Displays als 7 Zoll mit 1024 × 600
+- **Raspberry Pi 5** und andere Displays als die beiden unter [Was man braucht](#was-man-braucht)
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
 - **NFC-Leser im Gehäuse** – geprüft ist er offen am Raspberry Pi 4

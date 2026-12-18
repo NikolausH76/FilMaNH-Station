@@ -32,7 +32,7 @@ body:
     id: hardware
     attributes:
       label: Raspberry Pi, Display, Waage, Etikettendrucker / Raspberry Pi, display, scale, label printer
-      placeholder: "z.B. / e.g. Pi 4 2 GB, 7\" 1024 × 600, Dymo M5, Brother QL-800"
+      placeholder: "z.B. / e.g. Pi 4 2 GB, Touch Display 2, Dymo M5, Brother QL-800"
   - type: input
     id: printer
     attributes:
