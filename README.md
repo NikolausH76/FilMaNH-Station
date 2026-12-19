@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.5/filmanh-station-0.9.5.img.xz"><img src="https://img.shields.io/badge/Image_für_Raspberry_Pi-Download-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
   <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/Gehäuse-auf_MakerWorld-2A59D6?style=for-the-badge" alt="Gehäuse auf MakerWorld"></a>
   <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/FilMaNH-Mac,_Windows,_Android-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
 </p>
@@ -203,7 +203,7 @@ Die Druckdateien gibt es kostenlos auf [MakerWorld](https://makerworld.com/de/mo
 
 ## Image aufspielen und einrichten
 
-1. Das Image laden: [`filmanh-station-0.9.3.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.3/filmanh-station-0.9.3.img.xz) (etwa 890 MB). Nicht jede Version bringt ein neues
+1. Das Image laden: [`filmanh-station-0.9.5.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.5/filmanh-station-0.9.5.img.xz) (etwa 890 MB). Nicht jede Version bringt ein neues
    Image mit – nach dem Einrichten holt sich die Station die neueste Version selbst.
 2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die microSD-Karte schreiben:
    **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
