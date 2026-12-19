@@ -190,6 +190,9 @@ Alles im Einzelnen: [Handbuch für die Station](https://github.com/NikolausH76/F
 | **NFC-Leser** (optional) | Modul PN532 (V3) an der Stiftleiste des Pi, 4 Kabel; Anschluss im [Handbuch](https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/station.md#nfc-leser) |
 | **Gehäuse** (optional) | zum Selberdrucken, siehe unten |
 
+**Ohne Display:** Die Station läuft auch ohne Bildschirm. Image aufspielen, Netzwerkkabel und Strom anschließen, dann in
+FilMaNH am Rechner (ab 2.1.5) unter **Einstellungen › Station** einrichten.
+
 ## Gehäuse zum Drucken
 
 <p align="center">

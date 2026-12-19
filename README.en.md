@@ -191,6 +191,9 @@ Everything in detail: [station manual](https://github.com/NikolausH76/FilMaNH/bl
 | **NFC reader** (optional) | PN532 module (V3) on the pin header of the Pi, 4 wires; see the [manual](https://github.com/NikolausH76/FilMaNH/blob/main/handbook/station.md#nfc-reader) for wiring |
 | **Case** (optional) | to print yourself, see below |
 
+**Without a display:** The station also runs without a screen. Flash the image, connect the network cable and power, then
+set it up in FilMaNH on the computer (2.1.5 or later) under **Settings › Station**.
+
 ## Case to print
 
 <p align="center">
