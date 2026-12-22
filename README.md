@@ -36,6 +36,13 @@ die Station Original-Spulen von Bambu Lab und Snapmaker am eingebauten Chip.
 
 Restzeit, Spulen im AMS, Live-Bild und der Druck in 3D. Reicht eine Spule nicht, steht es gleich dabei.
 
+## Was kommt als Nächstes?
+
+<img src="bilder/plan.webp" width="100%" alt="Druckplan: Der A1 mini ist frei, der nächste Druck steht groß da">
+
+Der Druckplan zeigt groß, welcher Drucker frei ist, was als Nächstes dran ist und ob das Filament schon eingelegt ist.
+Drucke einplanen, verschieben und abhaken geht direkt am Display.
+
 ## Und wenn niemand tippt
 
 <img src="bilder/ruhe.webp" width="100%" alt="Ruhe-Anzeige mit Uhrzeit, Wetter und laufendem Druck">

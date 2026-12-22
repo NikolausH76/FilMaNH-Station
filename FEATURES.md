@@ -31,6 +31,14 @@
   assigning spools via NFC tags); experimentally also Klipper, Creality, Prusa,
   Anycubic, Elegoo and Flashforge
 
+## Print plan
+
+<img src="images/druckplan.png" alt="Print plan">
+
+- Which printer is free, what comes next, when it will be done and whether the filament is loaded
+- Plan prints (from the slicer or a USB stick), note them for later, move, edit, tick off and remove them
+- Quiet time and time for changing can be set; prints are started in the slicer or at the printer
+
 ## History and prints
 
 <img src="images/druck.png" alt="Print">

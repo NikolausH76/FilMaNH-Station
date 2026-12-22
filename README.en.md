@@ -36,6 +36,13 @@ station recognises original Bambu Lab and Snapmaker spools by their built-in chi
 
 Time left, spools in the AMS, live view and the print in 3D. If a spool won’t last, it says so right there.
 
+## What’s next?
+
+<img src="bilder/en/plan.webp" width="100%" alt="Print plan: the A1 mini is free, the next print is shown in large type">
+
+The print plan shows in large type which printer is free, what comes next and whether the filament is already loaded.
+Plan, move and tick off prints right on the display.
+
 ## And when nobody touches it
 
 <img src="bilder/en/ruhe.webp" width="100%" alt="Idle screen with time, weather and the current print">

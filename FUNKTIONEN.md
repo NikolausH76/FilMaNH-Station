@@ -30,6 +30,14 @@
   Spulen per NFC-Aufkleber zuordnen); experimentell auch Klipper, Creality, Prusa,
   Anycubic, Elegoo und Flashforge
 
+## Druckplan
+
+<img src="bilder/druckplan.png" alt="Druckplan">
+
+- Welcher Drucker frei ist, was als Nächstes kommt, wann es fertig ist und ob das Filament eingelegt ist
+- Drucke einplanen (aus dem Slicer oder vom USB-Stick), vormerken, verschieben, ändern, abhaken und entfernen
+- Ruhezeit und Zeit zum Wechseln einstellbar; gestartet wird im Slicer oder am Drucker
+
 ## Verlauf und Drucke
 
 <img src="bilder/druck.png" alt="Druck">
