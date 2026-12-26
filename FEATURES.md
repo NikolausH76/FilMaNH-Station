@@ -51,6 +51,14 @@
 - Statistics: prints, filament, costs, waste and purge waste, costs per month, per material, per printer and the most
   expensive models – for 30 days, the year or everything
 
+## Models and items
+
+- **Model catalog:** browse your own print models with picture, print time and cost, save them for later and plan them right
+  away; broken 3D models show a hint (adding, organising and repairing on the computer)
+- **Items with stock and storage place:** scan the label on the shelf, put in, take out, count, reprint (creating them on the
+  computer)
+- **Orders** show for each line what is in stock, where, and what is still missing
+
 ## Spools and labels
 
 <img src="images/spule.png" alt="Spool">
@@ -62,6 +70,12 @@
 - **NFC reader:** holding a spool to it opens the spool; write tags, create original Bambu Lab and Snapmaker spools
   from their built-in chip – without typing
 - **Reorder:** what's below minimum stock and what will run out soon at the current usage
+
+## Your own start page
+
+- Hold a tile, then move it, hide it or bring it back
+- Your own logo, light or dark, colourful or neutral, original or clear spools
+- Also runs without any display, set up and operated from the computer
 
 ## Idle screen
 

@@ -50,6 +50,14 @@
 - Auswertung: Drucke, Filament, Kosten, Ausschuss und Spülabfall, Kosten je Monat, je Material, je Drucker und die
   teuersten Modelle – für 30 Tage, das Jahr oder alles
 
+## Modelle und Artikel
+
+- **Modellkatalog:** die eigenen Druckmodelle mit Bild, Druckzeit und Kosten durchsehen, merken und direkt einplanen; kaputte
+  3D-Modelle haben einen Hinweis (hinzufügen, ordnen und reparieren am Rechner)
+- **Artikel mit Bestand und Lagerplatz:** Etikett am Regal scannen, einlagern, entnehmen, zählen, nachdrucken (anlegen am
+  Rechner)
+- **Aufträge** zeigen je Position, was auf Lager liegt, wo, und was noch fehlt
+
 ## Spulen und Etiketten
 
 <img src="bilder/spule.png" alt="Spule">
@@ -61,6 +69,12 @@
 - **NFC-Leser:** Spule davorhalten öffnet sie; Aufkleber beschreiben, Original-Spulen von Bambu Lab und Snapmaker mit
   ihrem eingebauten Chip anlegen – ohne etwas einzutippen
 - **Nachkaufen:** was unter Mindestbestand ist und was nach dem Verbrauch bald leer wird
+
+## Startseite nach Wunsch
+
+- Kachel gedrückt halten, dann verschieben, ausblenden und wieder dazuholen
+- Eigenes Logo, hell oder dunkel, Farben bunt oder neutral, Rollen im Original oder durchsichtig
+- Läuft auch ganz ohne Display, eingerichtet und bedient vom Rechner aus
 
 ## Ruhe-Anzeige
 
