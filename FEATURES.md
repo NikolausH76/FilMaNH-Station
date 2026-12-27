@@ -80,11 +80,13 @@
 
 ## Idle screen
 
-<img src="images/werkstatt.png" alt="Idle screen">
+<img src="images/werkstatt.webp" alt="Idle screen">
 
-- After 3 minutes without a touch: running prints in large type, readable from a few metres; otherwise the clock and
-  – with a place set – the weather
-- The weather as a moving picture above a landscape that changes with the seasons
+- After 3 minutes without a touch: the clock, running prints and – with a place set – the weather, readable from a few
+  metres
+- A moving lakeside landscape in the real weather, from sunrise to starry sky, with rain, snow, fog and thunderstorms;
+  the trees follow the seasons
+- The model grows along with the print
 - The progress bar in the colour of the filament that's printing right now
 - How many metres of filament are left to print to HQ 49504 – and then back home
 - With no print running, the display goes dark after an hour (adjustable) and saves power; on Touch Display 2 the

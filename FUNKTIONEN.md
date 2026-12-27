@@ -79,10 +79,12 @@
 
 ## Ruhe-Anzeige
 
-<img src="bilder/werkstatt.png" alt="Ruhe-Anzeige">
+<img src="bilder/werkstatt.webp" alt="Ruhe-Anzeige">
 
-- Nach 3 Minuten ohne Berührung: laufende Drucke groß, lesbar aus ein paar Metern; sonst Uhr und – mit gewähltem Ort – das Wetter
-- Das Wetter als bewegtes Bild über einer Landschaft, die sich mit den Jahreszeiten ändert
+- Nach 3 Minuten ohne Berührung: Uhr, laufende Drucke und – mit gewähltem Ort – das Wetter, lesbar aus ein paar Metern
+- Eine bewegte Landschaft am See im echten Wetter, vom Sonnenaufgang bis zum Sternenhimmel, mit Regen, Schnee, Nebel und
+  Gewitter; die Bäume folgen den Jahreszeiten
+- Das Modell wächst mit dem Druck
 - Der Fortschrittsbalken in der Farbe des Filaments, das gerade druckt
 - Wie viele Meter Filament noch zu drucken sind bis zum Headquarter 49504 – und danach zurück nach Hause
 - Ohne laufenden Druck wird das Display nach einer Stunde dunkel (einstellbar) und spart Strom; beim Touch Display 2

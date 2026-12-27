@@ -47,8 +47,8 @@ Plan, move and tick off prints right on the display.
 
 <img src="bilder/en/ruhe.webp" width="100%" alt="Idle screen with time, weather and the current print">
 
-Then the display shows in large type how far your prints are, plus the time and the weather. The landscape in the
-background changes with the seasons.
+Then the display shows the time, the weather and your running prints, and the model grows along with the print. The
+landscape behind them follows the real weather, the time of day and the seasons.
 
 ## With your computer or on its own
 
@@ -62,7 +62,7 @@ You can switch at any time and take all your data with you. For the details, see
 
 ## Build it yourself
 
-<a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="bilder/gehaeuse.webp" width="100%" alt="Open case with a Raspberry Pi, next to it the finished station"></a>
+<a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="bilder/en/gehaeuse.webp" width="100%" alt="Open case with a Raspberry Pi, next to it the finished station"></a>
 
 You print the case yourself. The files are free on [MakerWorld](https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure) and fit two displays.
 

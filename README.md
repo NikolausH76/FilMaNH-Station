@@ -47,8 +47,8 @@ Drucke einplanen, verschieben und abhaken geht direkt am Display.
 
 <img src="bilder/ruhe.webp" width="100%" alt="Ruhe-Anzeige mit Uhrzeit, Wetter und laufendem Druck">
 
-Dann zeigt das Display groß, wie weit die Drucke sind, dazu Uhr und Wetter. Die Landschaft im Hintergrund wechselt mit
-den Jahreszeiten.
+Dann zeigt das Display Uhr, Wetter und deine laufenden Drucke, und das Modell wächst mit dem Druck. Die Landschaft
+dahinter folgt dem echten Wetter, der Tageszeit und den Jahreszeiten.
 
 ## Mit Rechner oder ganz allein
 
