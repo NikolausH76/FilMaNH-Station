@@ -57,6 +57,7 @@
 - **Artikel mit Bestand und Lagerplatz:** Etikett am Regal scannen, einlagern, entnehmen, zählen, nachdrucken (anlegen am
   Rechner)
 - **Aufträge** zeigen je Position, was auf Lager liegt, wo, und was noch fehlt
+- **Nacharbeit abhaken:** Stützen ab, schleifen, prüfen, verpacken – je Position, alle auf einmal oder Stück für Stück
 
 ## Spulen und Etiketten
 

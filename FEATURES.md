@@ -58,6 +58,7 @@
 - **Items with stock and storage place:** scan the label on the shelf, put in, take out, count, reprint (creating them on the
   computer)
 - **Orders** show for each line what is in stock, where, and what is still missing
+- **Tick off finishing steps:** remove supports, sand, check, pack – for each line, all at once or piece by piece
 
 ## Spools and labels
 
