@@ -45,6 +45,7 @@
 
 - Every print with preview, 3D view, timelapse, filaments, costs (material, power, machine) and printer messages; the
   history can be filtered by printer
+- If the printer does not hand over the print file, the details from the same earlier print are used (Bambu Lab)
 - Decide and book open prints, undo a deduction, mark as waste, note, project
 - Projects with a selling price from costs, labour and markup; sales with invoices, quotes, customers and revenue
   (documents are written on the computer)
@@ -111,7 +112,8 @@ if the computer isn't always on.
 **Station as main device (FilMaNH 1.4.0 or later):** If you already use FilMaNH, you can transfer all data to the
 station – spools, prints, projects, photos and access codes. The station then works on its own, and FilMaNH on the
 computer can do everything as before; what you change there applies on the station. **Bring back** makes the computer the main device again at any time. The computer keeps forwarding
-print files from Bambu Studio and OrcaSlicer to the station so it knows the usage per spool.
+print files from Bambu Studio and OrcaSlicer to the station so it knows the usage per spool, along with the texts for
+printer messages.
 
 ## How it works together
 

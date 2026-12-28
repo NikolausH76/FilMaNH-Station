@@ -44,6 +44,7 @@
 
 - Jeder Druck mit Vorschaubild, 3D-Ansicht, Zeitraffer, Filamenten, Kosten (Material, Strom, Maschine) und Meldungen
   des Druckers; der Verlauf lässt sich nach Drucker filtern
+- Gibt der Drucker die Druckdatei nicht heraus, gelten die Angaben vom gleichen Druck davor (Bambu Lab)
 - Offene Drucke entscheiden und buchen, Buchung zurücknehmen, als Ausschuss markieren, Notiz, Projekt
 - Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag; Verkauf mit Rechnungen, Angeboten, Kunden und
   Umsatz (Belege schreiben am Rechner)
@@ -110,7 +111,7 @@ wenn der Rechner nicht immer läuft.
 übertragen – Spulen, Drucke, Projekte, Fotos und Zugangscodes. Danach arbeitet die Station allein, und FilMaNH auf dem
 Rechner kann alles wie vorher; was dort geändert wird, gilt auf der Station. Mit **Zurückholen** wird der Rechner
 jederzeit wieder Hauptgerät. Druckdateien aus Bambu Studio und OrcaSlicer bringt der Rechner weiter zur Station,
-damit sie den Verbrauch je Spule kennt.
+damit sie den Verbrauch je Spule kennt, dazu die Texte zu den Meldungen des Druckers.
 
 ## Zusammenspiel
 
