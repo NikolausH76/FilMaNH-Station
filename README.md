@@ -1,128 +1,122 @@
-<p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a></p>
 
-<h1 align="center"><img src="bilder/titel.webp" width="100%" alt="FilMaNH Station – Alles Wichtige direkt am Drucker. Ein Touch-Display zum Selberbauen."></h1>
+<h1 align="center"><img src="bilder/en/titel.webp" width="100%" alt="FilMaNH Station – Everything you need, right at the printer. A touch display to build yourself."></h1>
 
 <p align="center">
-  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.6/filmanh-station-0.9.6.img.xz"><img src="https://img.shields.io/badge/Raspberry_Pi-Image_laden-2A59D6?style=for-the-badge" alt="Image für Raspberry Pi laden"></a>
-  <a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="https://img.shields.io/badge/MakerWorld-Gehäuse-2A59D6?style=for-the-badge" alt="Gehäuse auf MakerWorld"></a>
-  <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/Mac_·_Windows_·_Android-FilMaNH-2A59D6?style=for-the-badge" alt="FilMaNH für Mac, Windows und Android"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.6/filmanh-station-0.9.6.img.xz"><img src="https://img.shields.io/badge/Raspberry_Pi-Get_the_image-2A59D6?style=for-the-badge" alt="Download the image for Raspberry Pi"></a>
+  <a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="https://img.shields.io/badge/MakerWorld-Case-2A59D6?style=for-the-badge" alt="Case on MakerWorld"></a>
+  <a href="https://github.com/NikolausH76/FilMaNH"><img src="https://img.shields.io/badge/Mac_·_Windows_·_Android-FilMaNH-2A59D6?style=for-the-badge" alt="FilMaNH for Mac, Windows and Android"></a>
 </p>
 
 <p align="center">
-  Kostenlos · ohne Konto · ohne Cloud · in 7 Sprachen<br>
-  <a href="https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/station.md">Handbuch</a> · <a href="FUNKTIONEN.md">Alle Funktionen</a> · <a href="https://github.com/NikolausH76/FilMaNH-Station/releases">Neuigkeiten</a> · <a href="https://ko-fi.com/filmanh">Unterstützen</a>
+  Free · no account · no cloud · in 7 languages<br>
+  <a href="https://github.com/NikolausH76/FilMaNH/blob/main/handbook/station.md">User guide</a> · <a href="FEATURES.md">All features</a> · <a href="https://github.com/NikolausH76/FilMaNH-Station/releases">What’s new</a> · <a href="https://ko-fi.com/filmanh">Support</a>
 </p>
 
-Die Spule liegt neben dem Drucker, der Rechner steht woanders. Die Station bringt [FilMaNH](https://github.com/NikolausH76/FilMaNH) dorthin, wo gedruckt
-wird: ein Raspberry Pi mit 7-Zoll-Touch-Display, auf Wunsch mit Waage und Etikettendrucker.
+The spool sits next to the printer, the computer is somewhere else. The station brings [FilMaNH](https://github.com/NikolausH76/FilMaNH) to where you
+print: a Raspberry Pi with a 7-inch touch display, optionally with a scale and a label printer.
 
-## Auflegen, antippen, fertig
+## Put it on, tap, done
 
-<img src="bilder/wiegen.webp" width="100%" alt="Wiegen: 1.034 g auf der Waage, die passende Spule ist vorgeschlagen">
+<img src="bilder/en/wiegen.webp" width="100%" alt="Weigh: 1,034 g on the scale, the matching spool is suggested">
 
-Leg die Spule auf die Waage, und die Station schlägt vor, welche es ist. Ein Tippen, und der Rest stimmt wieder. Ohne
-Waage gibst du das Gewicht einfach ein.
+Put the spool on the scale and the station suggests which one it is. One tap and the remaining amount is right again.
+Without a scale, just enter the weight.
 
-## Neue Spule in ein paar Sekunden
+## A new spool in a few seconds
 
-<img src="bilder/neu.webp" width="100%" alt="Neue Spule: Farbe auswählen">
+<img src="bilder/en/neu.webp" width="100%" alt="New spool: choosing the colour">
 
-Hersteller, Material und Farbe antippen, das Etikett kommt gleich aus dem Drucker daneben. Mit einem NFC-Leser erkennt
-die Station Original-Spulen von Bambu Lab und Snapmaker am eingebauten Chip.
+Tap brand, material and colour, and the label comes straight out of the printer next to it. With an NFC reader, the
+station recognises original Bambu Lab and Snapmaker spools by their built-in chip.
 
-## Alle Drucker im Blick
+## All your printers in view
 
-<img src="bilder/drucker.webp" width="100%" alt="Drucker H2C mit laufendem Druck, Restzeit und AMS">
+<img src="bilder/en/drucker.webp" width="100%" alt="H2C printer with the current print, time left and AMS">
 
-Restzeit, Spulen im AMS, Live-Bild und der Druck in 3D. Reicht eine Spule nicht, steht es gleich dabei.
+Time left, spools in the AMS, live view and the print in 3D. If a spool won’t last, it says so right there.
 
-## Was kommt als Nächstes?
+## What’s next?
 
-<img src="bilder/plan.webp" width="100%" alt="Druckplan: Der A1 mini ist frei, der nächste Druck steht groß da">
+<img src="bilder/en/plan.webp" width="100%" alt="Print plan: the A1 mini is free, the next print is shown in large type">
 
-Der Druckplan zeigt groß, welcher Drucker frei ist, was als Nächstes dran ist und ob das Filament schon eingelegt ist.
-Drucke einplanen, verschieben und abhaken geht direkt am Display.
+The print plan shows in large type which printer is free, what comes next and whether the filament is already loaded.
+Plan, move and tick off prints right on the display.
 
-## Und wenn niemand tippt
+## And when nobody touches it
 
-<img src="bilder/ruhe.webp" width="100%" alt="Ruhe-Anzeige mit Uhrzeit, Wetter und laufendem Druck">
+<img src="bilder/en/ruhe.webp" width="100%" alt="Idle screen with time, weather and the current print">
 
-Dann zeigt das Display Uhr, Wetter und deine laufenden Drucke, und das Modell wächst mit dem Druck. Die Landschaft
-dahinter folgt dem echten Wetter, der Tageszeit und den Jahreszeiten.
+Then the display shows the time, the weather and your running prints, and the model grows along with the print. The
+landscape behind them follows the real weather, the time of day and the seasons.
 
-## Mit Rechner oder ganz allein
+## With your computer or on its own
 
-| | Mit FilMaNH am Rechner | Station allein |
+| | With FilMaNH on the computer | Station on its own |
 |---|---|---|
-| **Spulen und Drucke** | liegen auf dem Rechner | liegen auf der Station |
-| **Rechner muss laufen** | ja | nein |
-| **Handy-App** | koppelt sich mit dem Rechner | koppelt sich mit der Station |
+| **Spools and prints** | live on the computer | live on the station |
+| **Computer must be running** | yes | no |
+| **Phone app** | pairs with the computer | pairs with the station |
 
-Du kannst jederzeit wechseln und nimmst alle Daten mit. Die Einzelheiten stehen unter
-[Zwei Betriebsarten](FUNKTIONEN.md#zwei-betriebsarten).
+You can switch at any time and take all your data with you. For the details, see [Two modes](FEATURES.md#two-modes).
 
-## Selber bauen
+## Build it yourself
 
-<a href="https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause"><img src="bilder/gehaeuse.webp" width="100%" alt="Gehäuse offen mit Raspberry Pi, daneben die fertige Station"></a>
+<a href="https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure"><img src="bilder/en/gehaeuse.webp" width="100%" alt="Open case with a Raspberry Pi, next to it the finished station"></a>
 
-Das Gehäuse druckst du selbst. Die Dateien gibt es kostenlos auf [MakerWorld](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause), passend für zwei Displays.
+You print the case yourself. The files are free on [MakerWorld](https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure) and fit two displays.
 
-## Was man braucht
+## What you need
 
-| Teil | Hinweis |
+| Part | Note |
 |---|---|
-| **Raspberry Pi 4** | ab 2 GB, damit geprüft. Ein Raspberry Pi 5 sollte gehen (nicht geprüft). |
-| **microSD-Karte** | ab 16 GB |
-| **7-Zoll-Touch-Display** | Beide geprüft, für beide gibt es ein Gehäuse:<br>• **Raspberry Pi Touch Display 2** (7 Zoll): kommt direkt an den Pi, auch der Strom. Helligkeit an der Station einstellbar.<br>• **HDMI-Touch-Display mit 1024 × 600**, Touch über USB. Das Gehäuse passt zu Displays mit einer Platine von 165 × 106 mm und 154 × 86 mm Bildfläche. |
-| **Netzteil** | offizielles USB-C-Netzteil für den Pi 4 (5,1 V, 3 A). Braucht ein HDMI-Display mehr Strom, als der Pi über USB abgibt: ein USB-Hub mit eigenem Netzteil. |
-| **Waage** (optional) | Dymo M5 per USB (andere USB-Waagen von Dymo sollten gehen). Sie schaltet sich nach 3 Minuten selbst ab; die Station zeigt dann „Waage aus“. |
-| **Etikettendrucker** (optional) | Brother QL per USB, z. B. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
-| **Barcode-Scanner** (optional) | jeder USB-Scanner, der wie eine Tastatur tippt: FilMaNH-Etiketten und EAN-Codes |
-| **NFC-Leser** (optional) | Modul PN532 (V3) an der Stiftleiste des Pi, 4 Kabel; Anschluss im [Handbuch](https://github.com/NikolausH76/FilMaNH/blob/main/handbuch/station.md#nfc-leser) |
-| **Gehäuse** (optional) | zum Selberdrucken, auf [MakerWorld](https://makerworld.com/de/models/3764952-filmanh-3d-druck-filament-verwaltung-gehause) |
+| **Raspberry Pi 4** | 2 GB or more, tested with it. A Raspberry Pi 5 should work (not tested). |
+| **microSD card** | 16 GB or more |
+| **7-inch touch display** | Both tested, with a case for each:<br>• **Raspberry Pi Touch Display 2** (7-inch): connects directly to the Pi, including power. Brightness can be set on the station.<br>• **HDMI touch display with 1024 × 600**, touch via USB. The case fits displays with a 165 × 106 mm board and a 154 × 86 mm picture area. |
+| **Power supply** | official USB-C power supply for the Pi 4 (5.1 V, 3 A). If an HDMI display needs more power than the Pi provides over USB: a USB hub with its own power supply. |
+| **Scale** (optional) | Dymo M5 via USB (other Dymo USB scales should work). It switches itself off after 3 minutes; the station then shows “Scale off”. |
+| **Label printer** (optional) | Brother QL via USB, e.g. QL-570, QL-700, QL-800, QL-820NWB, QL-1100 |
+| **Barcode scanner** (optional) | any USB scanner that types like a keyboard: FilMaNH labels and EAN codes |
+| **NFC reader** (optional) | PN532 module (V3) on the pin header of the Pi, 4 wires; see the [manual](https://github.com/NikolausH76/FilMaNH/blob/main/handbook/station.md#nfc-reader) for wiring |
+| **Case** (optional) | to print yourself, on [MakerWorld](https://makerworld.com/en/models/3764952-filmanh-3d-printing-filament-management-enclosure) |
 
-**Ohne Display:** Die Station läuft auch ohne Bildschirm. Image aufspielen, Netzwerkkabel und Strom anschließen, dann in
-FilMaNH am Rechner (ab 2.1.5) unter **Einstellungen › Station** einrichten.
+**Without a display:** The station also runs without a screen. Flash the image, connect the network cable and power, then
+set it up in FilMaNH on the computer (2.1.5 or later) under **Settings › Station**.
 
-## Image aufspielen und einrichten
+## Flash the image and set up
 
-1. Das Image laden: [`filmanh-station-0.9.6.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.6/filmanh-station-0.9.6.img.xz) (etwa 890 MB). Nicht jede Version bringt ein neues
-   Image mit – nach dem Einrichten holt sich die Station die neueste Version selbst.
-2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf die microSD-Karte schreiben:
-   **Betriebssystem › Eigenes Image** wählen, **ohne** eigene Einstellungen (WLAN und Land stellt man an der Station
-   ein).
-3. Karte in den Pi, Display, Waage und Etikettendrucker anschließen, Strom an.
-4. Die Station startet direkt in die Einrichtung: Sprache, Land und Zeitzone, WLAN (mit Kabel geht es ohne), dann das
-   **Hauptgerät**: **Diese Station** oder **Rechner**.
+1. Download the image: [`filmanh-station-0.9.6.img.xz`](https://github.com/NikolausH76/FilMaNH-Station/releases/download/v0.9.6/filmanh-station-0.9.6.img.xz) (about 890 MB). Not every version comes with a new
+   image – after setup, the station fetches the latest version itself.
+2. Write it to the microSD card with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): choose
+   **Operating system › Use custom**, **without** OS customisation (Wi-Fi and country are set on the station).
+3. Put the card in the Pi, connect the display, scale and label printer, power on.
+4. The station starts straight into setup: language, country and time zone, Wi-Fi (not needed with a cable), then the
+   **Main device**: **This station** or **Computer**.
 
-**Updates** sucht die Station selbst, jede Stunde; sofort geht es unter **Einstellungen › System** mit **Nach Updates
-suchen**. Gibt es eine neue Version, ist die Versionsnummer oben neben „FilMaNH Station“ rot, auch die Ruhe-Anzeige
-zeigt den Hinweis; installiert wird auf Knopfdruck unter **Einstellungen › System**. Ein Update ist nur das Programm
-(etwa 20 MB), kein neues Image. Updates sind signiert, die Station prüft das vor dem Einspielen. Sicherheitsupdates
-des Systems spielt Raspberry Pi OS selbst ein.
+The station looks for **updates** itself, every hour; to check right away, use **Check for updates** under
+**Settings › System**. If there's a new version, the version number next to “FilMaNH Station” at the top turns red,
+and the idle screen shows the hint too; it is installed with a tap under **Settings › System**. An update is just the
+program (about 20 MB), not a new image. Updates are signed, and the station checks this before installing. Raspberry
+Pi OS installs system security updates itself.
 
-## Deine Daten bleiben bei dir
+## Your data stays with you
 
-Die Daten bleiben bei dir: auf der Station oder auf deinem Rechner – kein Konto, keine Cloud, keine Analyse. Ins
-Internet geht die Station nur für ihre Updates und den Filament-Katalog (beides auf GitHub), für die
-Sicherheitsupdates von Raspberry Pi OS, für die Uhrzeit, für einen Shop-Link und – wenn du einen Ort wählst – für das
-Wetter von Open-Meteo. Mit Spoolman verbindet sie sich nur, wenn du das einrichtest. Die Zugangscodes der Drucker liegen
-verschlüsselt auf der Station. Mehr dazu:
-[Datenschutzerklärung](https://github.com/NikolausH76/FilMaNH/blob/main/DATENSCHUTZ.md)
+Your data stays with you: on the station or on your computer – no account, no cloud, no analytics. The station only
+goes online for its updates and the filament catalog (both on GitHub), for Raspberry Pi OS security updates, for the
+time, for a shop link and – if you choose a place – for the weather from Open-Meteo. It only connects to Spoolman if you
+set that up. The printers' access codes are stored encrypted on the station. More:
+[privacy statement](https://github.com/NikolausH76/FilMaNH/blob/main/DATENSCHUTZ.md)
 
-## Mithelfen
+## Help out
 
-Etwas geht nicht oder fehlt? Schreib ein [Issue](https://github.com/NikolausH76/FilMaNH-Station/issues). Was noch nicht am
-Gerät geprüft ist, steht unter [Eingebaut, aber noch nicht getestet](FUNKTIONEN.md#eingebaut-aber-noch-nicht-getestet).
+Something doesn’t work or is missing? Open an [issue](https://github.com/NikolausH76/FilMaNH-Station/issues). What hasn’t been checked on a real device yet is listed
+under [Built in, but not tested yet](FEATURES.md#built-in-but-not-tested-yet).
 
 ---
 
-© 2026 N. Hass. Kostenlos nutzbar, alle Rechte vorbehalten; der Quellcode ist nicht öffentlich. Gehäuse: Lizenz siehe MakerWorld.
-*Free to use, all rights reserved; the source code is not public. Case: see MakerWorld for the license.* ([Lizenz / License](LICENSE.txt))
+© 2026 N. Hass. Free to use, all rights reserved; the source code is not public. Case: see MakerWorld for the license. ([License](LICENSE.txt))
 
-Das Image enthält Raspberry Pi OS und freie Software unter ihren eigenen Lizenzen: [Fremde Bausteine](FREMDE-BAUSTEINE.txt).
-*The image contains Raspberry Pi OS and free software under their own licenses.*
+The image contains Raspberry Pi OS and free software under their own licenses: [third-party components](FREMDE-BAUSTEINE.txt).
 
-Die FilMaNH Station ist ein unabhängiges Projekt und nicht mit Bambu Lab, Snapmaker, Raspberry Pi Ltd, Dymo oder
-Brother verbunden. *FilMaNH Station is an independent project and not affiliated with Bambu Lab, Snapmaker,
-Raspberry Pi Ltd, Dymo or Brother.*
+FilMaNH Station is an independent project and not affiliated with Bambu Lab, Snapmaker, Raspberry Pi Ltd, Dymo or
+Brother.

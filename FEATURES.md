@@ -1,6 +1,6 @@
 # All features
 
-[← Back to the start page](README.en.md) · [Deutsch](FUNKTIONEN.md)
+[← Back to the start page](README.md) · [Deutsch](FUNKTIONEN.md)
 
 ## Weigh
 
@@ -132,7 +132,7 @@ printer messages.
 
 ## Built in, but not tested yet
 
-- **Raspberry Pi 5** and displays other than the two under [What you need](README.en.md#what-you-need)
+- **Raspberry Pi 5** and displays other than the two under [What you need](README.md#what-you-need)
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
 - **NFC reader inside the case** – tested uncovered on a Raspberry Pi 4

@@ -1,6 +1,6 @@
 # Alle Funktionen
 
-[← Zurück zur Startseite](README.md) · [English](FEATURES.md)
+[← Zurück zur Startseite](README.de.md) · [English](FEATURES.md)
 
 ## Wiegen
 
@@ -115,7 +115,7 @@ damit sie den Verbrauch je Spule kennt, dazu die Texte zu den Meldungen des Druc
 
 ## Zusammenspiel
 
-- **FilMaNH auf Mac und Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH) ist das Programm auf dem Rechner.
+- **FilMaNH auf Mac und Windows:** [FilMaNH](https://github.com/NikolausH76/FilMaNH/blob/main/README.de.md) ist das Programm auf dem Rechner.
   Ist der Rechner das Hauptgerät, nutzt die Station dessen Bestand; ist die Station das Hauptgerät, zeigt der Rechner
   ihren Stand an. Findet eines der Geräte das andere nicht mehr unter seiner Adresse (neue Adresse vom Router, WLAN
   statt Kabel), sucht es von selbst danach.
@@ -130,7 +130,7 @@ damit sie den Verbrauch je Spule kennt, dazu die Texte zu den Meldungen des Druc
 
 ## Eingebaut, aber noch nicht getestet
 
-- **Raspberry Pi 5** und andere Displays als die beiden unter [Was man braucht](README.md#was-man-braucht)
+- **Raspberry Pi 5** und andere Displays als die beiden unter [Was man braucht](README.de.md#was-man-braucht)
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
 - **NFC-Leser im Gehäuse** – geprüft ist er offen am Raspberry Pi 4
