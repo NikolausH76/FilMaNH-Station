@@ -25,6 +25,9 @@
 
 - Current print with time left, spools in the AMS and slots, printer messages
 - **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles
+- **Problems:** If a printer stops, cancels or disappears in the middle of a print, the display turns on and shows the reason; if
+  you like, it also reaches your phone while the app is closed (via the free app ntfy)
+- **Printer not connected?** The station checks why and tells you what helps
 - Chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
 - **Check print file:** are the spools enough, what does the print cost?
 - Bambu Lab (A1, P1, P2S, X1, H2, H3C) and Snapmaker U1 – also with Extended firmware (smooth live view, Spoolman,
@@ -67,6 +70,7 @@
 
 - Remaining amount, location, opened and dried date, history per spool; edit everything, including the number (e.g.
   for your own storage system)
+- **Change several spools at once:** location, labels, dried, archive, shop and price
 - Labels with number, colour and QR code: Brother QL via USB, Dymo LabelWriter and other label printers, also on A4
   sheets
 - **NFC reader:** holding a spool to it opens the spool; write tags, create original Bambu Lab and Snapmaker spools
@@ -87,7 +91,12 @@
   metres
 - A moving lakeside landscape in the real weather, from sunrise to starry sky, with rain, snow, fog and thunderstorms;
   the trees follow the seasons
+- In the evening the lights go on in the house, and on festive days something happens outside, matching your country: fireworks on
+  New Year's Eve, the bunny at Easter, pumpkins at Halloween, red lanterns at Lunar New Year and more. Everything is
+  mirrored in the lake
+- On many days, it tells you what is being celebrated somewhere in the world
 - The model grows along with the print
+- At the bottom right, load and temperature of the Raspberry Pi and free space on the card and USB storage
 - The progress bar in the colour of the filament that's printing right now
 - How many metres of filament are left to print to HQ 49504 – and then back home
 - With no print running, the display goes dark after an hour (adjustable) and saves power; on Touch Display 2 the

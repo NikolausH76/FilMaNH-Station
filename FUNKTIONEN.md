@@ -24,6 +24,9 @@
 
 - Laufender Druck mit Restzeit, Spulen in AMS und Slots, Hinweise des Druckers
 - **Live-Bild** der Druckerkamera; **Alle Drucker anzeigen** zeigt alle Kameras gleichzeitig als Kacheln
+- **Störungen:** Hält ein Drucker an, bricht er ab oder ist er mitten im Druck weg, geht das Display an und zeigt den Grund; auf
+  Wunsch kommt es auch aufs Handy, wenn die App zu ist (über die freie App ntfy)
+- **Drucker nicht verbunden?** Die Station prüft, woran es liegt, und sagt, was hilft
 - Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
 - **Druckdatei prüfen:** Reichen die Spulen, was kostet der Druck?
 - Bambu Lab (A1, P1, P2S, X1, H2, H3C) und Snapmaker U1 – auch mit Extended Firmware (flüssiges Live-Bild, Spoolman,
@@ -66,6 +69,7 @@
 
 - Rest, Lagerort, Öffnungs- und Trockendatum, Verlauf je Spule; alles bearbeiten, auch die Nummer (z.B. für ein
   eigenes Lagersystem)
+- **Mehrere Spulen auf einmal ändern:** Lagerort, Etiketten, getrocknet, archivieren, Händler und Preis
 - Etiketten mit Nummer, Farbe und QR-Code: Brother QL per USB, Dymo LabelWriter und andere Etikettendrucker, auch auf
   A4-Bögen
 - **NFC-Leser:** Spule davorhalten öffnet sie; Aufkleber beschreiben, Original-Spulen von Bambu Lab und Snapmaker mit
@@ -85,7 +89,11 @@
 - Nach 3 Minuten ohne Berührung: Uhr, laufende Drucke und – mit gewähltem Ort – das Wetter, lesbar aus ein paar Metern
 - Eine bewegte Landschaft am See im echten Wetter, vom Sonnenaufgang bis zum Sternenhimmel, mit Regen, Schnee, Nebel und
   Gewitter; die Bäume folgen den Jahreszeiten
+- Im Haus geht abends das Licht an, und an Festtagen ist draußen etwas los, passend zum Land: Feuerwerk an Silvester, der Hase
+  zu Ostern, Kürbisse an Halloween, rote Laternen zum Mondneujahr und mehr. Alles spiegelt sich im See
+- An vielen Tagen steht da, was gerade irgendwo auf der Welt gefeiert wird
 - Das Modell wächst mit dem Druck
+- Unten rechts Auslastung und Temperatur des Raspberry Pi und der freie Platz auf Karte und USB-Speicher
 - Der Fortschrittsbalken in der Farbe des Filaments, das gerade druckt
 - Wie viele Meter Filament noch zu drucken sind bis zum Headquarter 49504 – und danach zurück nach Hause
 - Ohne laufenden Druck wird das Display nach einer Stunde dunkel (einstellbar) und spart Strom; beim Touch Display 2
