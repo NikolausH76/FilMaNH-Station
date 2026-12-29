@@ -23,9 +23,13 @@
 <img src="bilder/drucker.png" alt="Drucker">
 
 - Laufender Druck mit Restzeit, Spulen in AMS und Slots, Hinweise des Druckers
-- **Live-Bild** der Druckerkamera; **Alle Drucker anzeigen** zeigt alle Kameras gleichzeitig als Kacheln
-- **Störungen:** Hält ein Drucker an, bricht er ab oder ist er mitten im Druck weg, geht das Display an und zeigt den Grund; auf
-  Wunsch kommt es auch aufs Handy, wenn die App zu ist (über die freie App ntfy)
+- **Live-Bild** der Druckerkamera; **Alle Drucker anzeigen** zeigt alle Kameras gleichzeitig als Kacheln, auch eigene
+  Netzwerkkameras (RTSP, MJPEG oder JPEG)
+- **Temperaturen:** Düse, Bett und Kammer beim laufenden Druck; Antippen zeigt den Verlauf seit Druckbeginn
+- **Störungen:** Hält ein Drucker an, bricht er ab oder ist er mitten im Druck weg, geht das Display an und zeigt den Grund
+- **Mitteilungen, wie du sie willst:** je Anlass am Rechner, am Handy oder gar nicht, z.B. gleich Pause, Bett abgekühlt, Spule
+  fast leer, Wartung fällig; auf Wunsch auch, wenn die Handy-App zu ist (über die freie App ntfy)
+- **Gut geworden?** Nach jedem Druck mit einem Tippen als Ausschuss zählen, ohne Antwort gilt er als gut
 - **Drucker nicht verbunden?** Die Station prüft, woran es liegt, und sagt, was hilft
 - Innenlicht, Wartungsplan, Speicher des Druckers, Feuchte der AMS, 3D-Ansicht des laufenden Drucks
 - **Druckdatei prüfen:** Reichen die Spulen, was kostet der Druck?
@@ -70,6 +74,7 @@
 - Rest, Lagerort, Öffnungs- und Trockendatum, Verlauf je Spule; alles bearbeiten, auch die Nummer (z.B. für ein
   eigenes Lagersystem)
 - **Mehrere Spulen auf einmal ändern:** Lagerort, Etiketten, getrocknet, archivieren, Händler und Preis
+- **Aus einer Liste:** Spulen aus Excel, Numbers, Spoolman oder Bambuddy (CSV) vom USB-Stick einlesen, auch dorthin sichern
 - Etiketten mit Nummer, Farbe und QR-Code: Brother QL per USB, Dymo LabelWriter und andere Etikettendrucker, auch auf
   A4-Bögen
 - **NFC-Leser:** Spule davorhalten öffnet sie; Aufkleber beschreiben, Original-Spulen von Bambu Lab und Snapmaker mit
@@ -141,6 +146,7 @@ damit sie den Verbrauch je Spule kennt, dazu die Texte zu den Meldungen des Druc
 - **Raspberry Pi 5** und andere Displays als die beiden unter [Was man braucht](README.de.md#was-man-braucht)
 - **Live-Bild bei X1, P1 und P2S** – geprüft mit H2C, A1 mini und Snapmaker U1, einzeln und unter **Alle Drucker
   anzeigen**
+- **Eigene Netzwerkkameras** – noch mit keiner echten Kamera; **ntfy** – noch mit keinem echten Handy
 - **NFC-Leser im Gehäuse** – geprüft ist er offen am Raspberry Pi 4
 - **Dymo LabelWriter** und andere Etikettendrucker mit Treiber – geprüft mit einem Bürodrucker im Netz auf A4-Bögen
 - **Klipper, Creality, Prusa, Anycubic, Elegoo und Flashforge** (experimentell) und **Bambu H3C** – noch an keinem

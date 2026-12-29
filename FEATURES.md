@@ -24,9 +24,13 @@
 <img src="images/drucker.png" alt="Printers">
 
 - Current print with time left, spools in the AMS and slots, printer messages
-- **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles
-- **Problems:** If a printer stops, cancels or disappears in the middle of a print, the display turns on and shows the reason; if
-  you like, it also reaches your phone while the app is closed (via the free app ntfy)
+- **Live view** of the printer camera; **Show all printers** shows all cameras at once as tiles, also your own network cameras
+  (RTSP, MJPEG or JPEG)
+- **Temperatures:** nozzle, bed and chamber during the print; tap them for the history since the start of the print
+- **Problems:** If a printer stops, cancels or disappears in the middle of a print, the display turns on and shows the reason
+- **Notifications your way:** for each occasion on the computer, on the phone or not at all, e.g. pause coming up, bed cooled
+  down, spool almost empty, maintenance due; if you like, also while the phone app is closed (via the free app ntfy)
+- **Did it turn out well?** Count a print as waste with one tap when it's done; without an answer it counts as good
 - **Printer not connected?** The station checks why and tells you what helps
 - Chamber light, maintenance plan, printer storage, AMS humidity, 3D view of the current print
 - **Check print file:** are the spools enough, what does the print cost?
@@ -71,6 +75,7 @@
 - Remaining amount, location, opened and dried date, history per spool; edit everything, including the number (e.g.
   for your own storage system)
 - **Change several spools at once:** location, labels, dried, archive, shop and price
+- **From a list:** import spools from Excel, Numbers, Spoolman or Bambuddy (CSV) from a USB stick, or save them there
 - Labels with number, colour and QR code: Brother QL via USB, Dymo LabelWriter and other label printers, also on A4
   sheets
 - **NFC reader:** holding a spool to it opens the spool; write tags, create original Bambu Lab and Snapmaker spools
@@ -144,6 +149,7 @@ printer messages.
 - **Raspberry Pi 5** and displays other than the two under [What you need](README.md#what-you-need)
 - **Live view on X1, P1 and P2S** – tested with H2C, A1 mini and Snapmaker U1, on its own and under **Show all
   printers**
+- **Your own network cameras** – not yet with a real camera; **ntfy** – not yet with a real phone
 - **NFC reader inside the case** – tested uncovered on a Raspberry Pi 4
 - **Dymo LabelWriter** and other label printers with a driver – tested with an office printer on the network on A4
   sheets
