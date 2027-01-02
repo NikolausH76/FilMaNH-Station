@@ -52,7 +52,8 @@
 
 - Every print with preview, 3D view, timelapse, filaments, costs (material, power, machine) and printer messages; the
   history can be filtered by printer
-- If the printer does not hand over the print file, the details from the same earlier print are used (Bambu Lab)
+- If the printer does not hand over the print file, the details from the same earlier print are used (Bambu Lab).
+  Otherwise you enter the usage yourself, on the computer, at the station or on the phone
 - Decide and book open prints, undo a deduction, mark as waste, note, project
 - Projects with a selling price from costs, labour and markup; sales with invoices, quotes, customers and revenue
   (documents are written on the computer)

@@ -51,7 +51,8 @@
 
 - Jeder Druck mit Vorschaubild, 3D-Ansicht, Zeitraffer, Filamenten, Kosten (Material, Strom, Maschine) und Meldungen
   des Druckers; der Verlauf lässt sich nach Drucker filtern
-- Gibt der Drucker die Druckdatei nicht heraus, gelten die Angaben vom gleichen Druck davor (Bambu Lab)
+- Gibt der Drucker die Druckdatei nicht heraus, gelten die Angaben vom gleichen Druck davor (Bambu Lab). Sonst trägst
+  du den Verbrauch selbst ein, am Rechner, an der Station oder mit dem Handy
 - Offene Drucke entscheiden und buchen, Buchung zurücknehmen, als Ausschuss markieren, Notiz, Projekt
 - Projekte mit Verkaufspreis aus Kosten, Arbeitszeit und Aufschlag; Verkauf mit Rechnungen, Angeboten, Kunden und
   Umsatz (Belege schreiben am Rechner)
